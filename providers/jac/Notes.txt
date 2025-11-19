@@ -1,0 +1,321 @@
+Data=<SearchRequest>
+  <LoginDetails>
+    <Login>RoomRes</Login>
+    <Password>testxml</Password>
+    <Locale></Locale>
+    <AgentReference></AgentReference>
+  </LoginDetails>
+  <SearchDetails>
+    <ArrivalDate>2017-03-26</ArrivalDate>
+    <Duration>7</Duration>
+    <RegionID>72</RegionID>
+    <MealBasisID>0</MealBasisID>
+    <MinStarRating>0</MinStarRating>
+    <ContractSpecialOfferID>0</ContractSpecialOfferID>
+    <RoomRequests>
+      <RoomRequest>
+        <Adults>2</Adults>
+        <Children>0</Children>
+        <Infants>0</Infants>
+      </RoomRequest>
+    </RoomRequests>
+  </SearchDetails>
+</SearchRequest>
+
+
+
+
+Data=<SearchRequest>
+<LoginDetails>
+<Login>RoomRes</Login>
+<Password>testxml</Password>
+<Locale></Locale>
+<AgentReference></AgentReference>
+</LoginDetails>
+<SearchDetails>
+<ArrivalDate>2017-08-01</ArrivalDate>
+<Duration>2</Duration>
+<PropertyReferenceIDs>
+<PropertyReferenceID>68767</PropertyReferenceID>
+<PropertyReferenceID>68734</PropertyReferenceID>
+</PropertyReferenceIDs>
+<MealBasisID>0</MealBasisID>
+<MinStarRating>0</MinStarRating>
+<RoomRequests>
+<RoomRequest>
+<Adults>2</Adults>
+<Children>1</Children>
+<Infants>0</Infants>
+<ChildAges>
+<ChildAge><Age>9</Age></ChildAge>
+</ChildAges>
+</RoomRequest>
+<RoomRequest>
+<Adults>3</Adults>
+<Children>0</Children>
+<Infants>0</Infants>
+</RoomRequest>
+</RoomRequests>
+</SearchDetails>
+</SearchRequest>
+
+
+
+Data=<SearchRequest>
+<LoginDetails>
+<Login>RoomRes</Login>
+<Password>testxml</Password>
+<Locale></Locale>
+<AgentReference></AgentReference>
+</LoginDetails>
+<SearchDetails>
+<ArrivalDate>2017-08-01</ArrivalDate>
+<Duration>2</Duration>
+<PropertyReferenceIDs>
+<PropertyReferenceID>68767</PropertyReferenceID>
+<PropertyReferenceID>68734</PropertyReferenceID>
+</PropertyReferenceIDs>
+<MealBasisID>0</MealBasisID>
+<MinStarRating>0</MinStarRating>
+<RoomRequests>
+<RoomRequest>
+<Adults>2</Adults>
+<Children>0</Children>
+<Infants>0</Infants>
+</RoomRequest>
+<RoomRequest>
+<Adults>5</Adults>
+<Children>0</Children>
+<Infants>0</Infants>
+</RoomRequest>
+</RoomRequests>
+</SearchDetails>
+</SearchRequest>
+
+
+
+
+
+
+
+
+<SearchRequest>
+<LoginDetails>
+<Login>RoomRes</Login>
+<Password>testxml</Password>
+<Locale></Locale>
+<AgentReference></AgentReference>
+</LoginDetails>
+<SearchDetails>
+<ArrivalDate>2017-09-01</ArrivalDate>
+<Duration>2</Duration>
+<PropertyReferenceIDs>
+<PropertyReferenceID>32490</PropertyReferenceID>
+</PropertyReferenceIDs>
+<MealBasisID>0</MealBasisID>
+<MinStarRating>0</MinStarRating>
+<RoomRequests>
+<RoomRequest>
+<Adults>2</Adults>
+<Children>0</Children>
+<Infants>0</Infants>
+</RoomRequest>
+<RoomRequest>
+<Adults>2</Adults>
+<Children>0</Children>
+<Infants>0</Infants>
+</RoomRequest>
+</RoomRequests>
+</SearchDetails>
+</SearchRequest>
+
+
+
+
+<PreBookRequest>
+<LoginDetails>
+<Login>RoomRes</Login>
+<Password>testxml</Password>
+<Locale></Locale>
+<AgentReference></AgentReference>
+</LoginDetails>
+<BookingDetails>
+<PropertyID>2394</PropertyID>
+<ArrivalDate>2017-08-01</ArrivalDate>
+<Duration>2</Duration>
+<RoomBookings>
+<RoomBooking>
+<PropertyRoomTypeID>15329</PropertyRoomTypeID>
+<MealBasisID>1</MealBasisID>
+<Adults>2</Adults>
+</RoomBooking>
+<RoomBooking>
+<PropertyRoomTypeID>15329</PropertyRoomTypeID>
+<MealBasisID>1</MealBasisID>
+<Adults>2</Adults>
+</RoomBooking>
+</RoomBookings>
+</BookingDetails>
+</PreBookRequest>
+
+<PreBookResponse>
+    <ReturnStatus>
+        <Success>true</Success>
+        <Exception />
+    </ReturnStatus>
+    <PreBookingToken>318115#0#318116</PreBookingToken>
+    <TotalPrice>69.85</TotalPrice>
+    <TotalCommission>0</TotalCommission>
+    <VATOnCommission>0.00</VATOnCommission>
+    <Cancellations>
+        <Cancellation>
+            <StartDate>2017-05-21T00:00:00</StartDate>
+            <EndDate>2017-07-29T00:00:00</EndDate>
+            <Penalty>0.00</Penalty>
+        </Cancellation>
+        <Cancellation>
+            <StartDate>2017-07-30T00:00:00</StartDate>
+            <EndDate>2017-07-31T00:00:00</EndDate>
+            <Penalty>34.93</Penalty>
+        </Cancellation>
+        <Cancellation>
+            <StartDate>2017-08-01T00:00:00</StartDate>
+            <EndDate>2099-12-31T00:00:00</EndDate>
+            <Penalty>69.85</Penalty>
+        </Cancellation>
+    </Cancellations>
+</PreBookResponse>
+
+
+
+
+
+<SearchRequest>
+	<LoginDetails>
+		<Login>RoomRes</Login>
+		<Password>testxml</Password>
+		<Locale></Locale>
+		<AgentReference></AgentReference>
+	</LoginDetails>
+	<SearchDetails>
+		<ArrivalDate>2017-06-01</ArrivalDate>
+		<Duration>2</Duration>
+	</SearchDetails>
+	<PropertyReferenceIDs>
+		<PropertyReferenceID>68767</PropertyReferenceID>
+	</PropertyReferenceIDs>
+	<MealBasisID>0</MealBasisID>
+	<MinStarRating>0</MinStarRating>
+	<RoomRequests>
+		<RoomRequest>
+			<Adults>2</Adults>
+			<Children>0</Children>
+			<Infants>0</Infants>
+			<ChildAges></ChildAges>
+		</RoomRequest>
+	</RoomRequests>
+</SearchRequest>
+
+
+
+
+Data=<SearchRequest>
+  <LoginDetails>
+    <Login>RoomRes</Login>
+    <Password>testxml</Password>
+    <Locale></Locale>
+    <AgentReference></AgentReference>
+  </LoginDetails>
+  <SearchDetails>
+    <ArrivalDate>2017-07-23</ArrivalDate>
+    <Duration>7</Duration>
+    <RegionID>72</RegionID>
+    <MealBasisID>0</MealBasisID>
+    <MinStarRating>0</MinStarRating>
+    <ContractSpecialOfferID>0</ContractSpecialOfferID>
+    <RoomRequests>
+      <RoomRequest>
+        <Adults>2</Adults>
+        <Children>0</Children>
+        <Infants>0</Infants>
+      </RoomRequest>
+    </RoomRequests>
+  </SearchDetails>
+</SearchRequest>
+
+
+
+
+{"propertyid":"2394","propertyreferenceid":"68767","roomtyperefs":[{"roomtypeid":"15329","bookingtoken":"","mealbasisid":1,"seq":1,"requestedroom":{"adults":2,"children":0,"infants":0,"childages":null}}]}
+
+{"propertyid":"2394","propertyreferenceid":"68767","roomtyperefs":[{"roomtypeid":"15329","bookingtoken":"","mealbasisid":1,"seq":1,"requestedroom":{"adults":2,"children":0,"infants":0,"childages":null}}]}
+
+
+
+
+--- booking
+
+<BookRequest>
+	<LoginDetails>
+		<Login>RoomRes</Login>
+		<Password>testxml</Password>
+		<Locale></Locale>
+		<AgentReference></AgentReference>
+	</LoginDetails>
+	<BookingDetails>
+		<PropertyID>2394</PropertyID>
+		<PreBookingToken>329249#0#329250</PreBookingToken>
+		<ArrivalDate>2017-06-01</ArrivalDate>
+		<Duration>2</Duration>
+		<LeadGuestTitle>Mr</LeadGuestTitle>
+		<LeadGuestFirstName>John</LeadGuestFirstName>
+		<LeadGuestLastName>Doe</LeadGuestLastName>
+		<LeadGuestAddress1></LeadGuestAddress1>
+		<LeadGuestTownCity></LeadGuestTownCity>
+		<LeadGuestPostcode></LeadGuestPostcode>
+		<LeadGuestPhone></LeadGuestPhone>
+		<LeadGuestEmail>johndoe@mail.com</LeadGuestEmail>
+		<Request>Special Room Note 1</Request>
+		<TradeReference>111111</TradeReference>
+		<RoomBookings>
+			<RoomBooking>
+				<PropertyRoomTypeID>15329</PropertyRoomTypeID>
+				<BookingToken></BookingToken>
+				<MealBasisID>1</MealBasisID>
+				<Adults>2</Adults>
+				<Children>0</Children>
+				<Infants>0</Infants>
+				<Guests>
+					<Guest>
+						<Type>Adult</Type>
+						<Title>Mr</Title>
+						<FirstName>John</FirstName>
+						<LastName>Doe</LastName>
+						<Age>30</Age>
+						<Nationality></Nationality>
+					</Guest>
+					<Guest>
+						<Type>Adult</Type>
+						<Title>Mr</Title>
+						<FirstName>Li</FirstName>
+						<LastName>Na</LastName>
+						<Age>30</Age>
+						<Nationality></Nationality>
+					</Guest>
+				</Guests>
+			</RoomBooking>
+		</RoomBookings>
+	</BookingDetails>
+</BookRequest>
+
+
+
+<BookResponse><ReturnStatus><Success>true</Success><Exception /></ReturnStatus><BookingReference>1537240</BookingReference><TradeReference>111111</TradeReference><TotalPrice>34.93</TotalPrice><TotalCommission>0.00</TotalCommission><CustomerTotalPrice>34.93</CustomerTotalPrice><PaymentsDue /><PropertyBookings><PropertyBooking><PropertyBookingReference /><Supplier>Exclusively Hotels</Supplier><SupplierReference /></PropertyBooking></PropertyBookings></BookResponse>
+
+
+
+
+
+
+
+

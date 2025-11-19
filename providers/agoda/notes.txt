@@ -1,0 +1,70 @@
+<AvailabilityRequestV2 xmlns="http://xml.agoda.com" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" siteid="1772603" apikey="775E9E66-C237-4593-9A6C-4F659839F553" async="false" waittime="12">
+	<Type>6</Type>
+	<Id>79640,868983,96047,146775,340278,413482,95621,206981,340126,268442,340686,203039,223695,502135,449402,95391,173168,202905,105869,268446,95513,106737</Id>
+	<Radius>0</Radius>
+	<Latitude>0</Latitude>
+	<Longitude>0</Longitude>
+	<CheckIn>2017-07-21</CheckIn>
+	<CheckOut>2017-07-23</CheckOut>
+	<Rooms>1</Rooms>
+	<Adults>2</Adults>
+	<Children>0</Children>
+	<Language>en-au</Language>
+	<Currency>AUD</Currency>
+</AvailabilityRequestV2>
+INFORMATION (40d7f4cc-5c59-4e99-ad6c-cdefe5524995:33d85ac6-18fb-4215-ab50-3643632e9ed1): AvailabilityRequestBatch - request data message: <AvailabilityRequestV2 xmlns="http://xml.agoda.com" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" siteid="1772603" apikey="775E9E66-C237-4593-9A6C-4F659839F553" async="false" waittime="12">
+	<Type>6</Type>
+	<Id>269136,146771,623928,75444,173410,201881,95343,202744,413442,341785,172348,96040,75786,146772,83399,461283,164455,268750,176728,96191,207622,302856,211695,207277,340807,348080,95779,73521,83276,98017</Id>
+	<Radius>0</Radius>
+	<Latitude>0</Latitude>
+	<Longitude>0</Longitude>
+	<CheckIn>2017-07-21</CheckIn>
+	<CheckOut>2017-07-23</CheckOut>
+	<Rooms>1</Rooms>
+	<Adults>2</Adults>
+	<Children>0</Children>
+	<Language>en-au</Language>
+	<Currency>AUD</Currency>
+</AvailabilityRequestV2>
+
+
+
+"{"notes": "[03/05/2017 07:49:38] Nic Bryant updated booking:\n- Booking Reference: 254-1578310 -> 254-1578312\n- Supplier Total: $278.88 -> $316.89", "rooms": [{"adults": 1, "guests": [{"type": "AD", "lastname": "Hickey", "firstname": "Lindy"}], "children": 0, "rateCode": "20170617|20170618|W|254|142665|CAB.ST|PPA|RO||1~1~0||P@4BBD5737E75E40D2B9DC3D444129303D"}], "roomId": "CAB.ST", "roomNRF": false, "lastname": "Hickey", "firstname": "Lindy", "hotelFees": [], "hotelName": "YOTEL New York at Times Square", "roomPromo": false, "hotelNotes": "<p>All customers including children must have current personal and family documentation, either passport or National Identity Document, as required by the country or countries visited.</p>. The Cabin Economy / Cabin Standard / Double Standard comfortably sleeps1 person, but can accommodate 2: the room is 11 sq m / 114 Sq ft. The room has limited storage and is suitable for short stays.. . - The person whose name is on the reservation must be at least 21 years of age to check in.. - Free Wifi. . The quoted rates are for individual reservations only. Reservations of more than 10 people/5 rooms may be regarded as a group and these rates will not apply. The hotel reserves the right to cancel such bookings.. . At most New York hotels, if 10 or more passengers arrive at the hotel together via the same shared means of transportation; they are regarded as a group and are subject to a mandatory round-trip baggage handling charge, per person. If the hotel determines that a group has been booked, baggage handling charges will be added to your booking. .  Minimum check-in age 21", "surcharges": [], "bookingEmail": "marilyn@reho.com", "hotelAddress": "570 Tenth Avenue, New York, NY, 10036, US", "roomRateCode": "20170617|20170618|W|254|142665|CAB.ST|PPA|RO||1~1~0||P@4BBD5737E75E40D2B9DC3D444129303D", "roomBreakfast": false, "cancelPolicies": "The following cancellation fees apply:<br />$295.61 after 14/06/2017 11:59 PM", "providerBooking": {"hotel": {"code": 142665, "name": "Yotel New York at Times Square", "rooms": [{"id": 1, "code": "CAB.ST", "name": "Cabin STANDARD", "paxes": [{"name": "Lindy", "type": "AD", "roomId": 1, "surname": "Hickey"}], "rates": [{"net": "278.88", "rooms": 1, "boardCode": "RO", "boardName": "ROOM ONLY", "packaging": true, "rateClass": "NOR", "paymentType": "AT_WEB", "rateComments": "Minimum check-in age 21. . \nThe Cabin Economy / Cabin Standard / Double Standard comfortably sleeps1 person, but can accommodate 2: the room is 11 sq m / 114 Sq ft. The room has limited storage and is suitable for short stays.\n\n- The person whose name is on the reservation must be at least 21 years of age to check in.\n- Free Wifi\n\nThe quoted rates are for individual reservations only. Reservations of more than 10 people/5 rooms may be regarded as a group and these rates will not apply. The hotel reserves the right to cancel such bookings.\n\nAt most New York hotels, if 10 or more passengers arrive at the hotel together via the same shared means of transportation; they are regarded as a group and are subject to a mandatory round-trip baggage handling charge, per person. If the hotel determines that a group has been booked, baggage handling charges will be added to your booking.", "cancellationPolicies": [{"from": "2017-06-14T23:59:00-04:00", "amount": "278.88"}]}], "status": "CONFIRMED"}], "checkIn": "2017-06-17", "checkOut": "2017-06-18", "currency": "AUD", "latitude": "40.759236", "supplier": {"name": "HOTELBEDS USA", "vatNumber": "592952685"}, "totalNet": "278.88", "zoneCode": 15, "zoneName": "Midtown West", "longitude": "-73.995612", "categoryCode": "4EST", "categoryName": "4 STARS", "destinationCode": "NYC", "destinationName": "New York Area - NY"}, "holder": {"name": "LINDY", "surname": "HICKEY"}, "status": "CONFIRMED", "currency": "AUD", "totalNet": 278.88, "reference": "254-1578310", "creationDate": "2017-05-03", "creationUser": "mjc3h8ws3z3zrqwqvasr4p8f", "pendingAmount": 278.88, "clientReference": "72569", "modificationPolicies": {"cancellation": true, "modification": true}}, "freeCancellation": "FREE Cancellation until 14/06/2017 11:59 PM"}"
+
+
+{"Rooms":[{"adults":2,"children":0}],"CheckIn":"2017-06-01","CheckOut":"2017-06-02", "ProviderId": 2,"Lat":null,"Lon":null,"MinStarRating":null,"MaxStarRating":null,"HotelIds":["121518"],"CurrencyCode":"AUD"}
+
+{"Rooms":[{"adults":2,"children":0}],"CheckIn":"2017-06-01","CheckOut":"2017-06-02", "ProviderId": 2,"Lat":null,"Lon":null,"MinStarRating":null,"MaxStarRating":null,"HotelIds":["SYD;MAC", "SYD;MAC2", "SYD;MAC3", "SYD;MAC4", "SYD;MAC5", "SYD;MAC6"],"CurrencyCode":"AUD"}
+
+"SYD;MAC", "SYD;MAC2", "SYD;MAC3", "SYD;MAC4", "SYD;MAC5", "SYD;MAC6"
+
+
+
+XML Availability
+
+http://affiliateapi7643.agoda.com/xmlpartner/xmlservice/search_lrv3
+
+XML Booking
+
+https://affiliateapisecure.agoda.com/xmlpartner/xmlbookservice/book_v3
+
+XML Booking List
+
+https://affiliateapisecure.agoda.com/xmlpartner/xmlbookservice/booklist_v2
+
+XML Booking Details
+
+https://affiliateapisecure.agoda.com/xmlpartner/xmlbookservice/bookdetail_v2
+
+XML Cancellation
+
+https://affiliateapisecure.agoda.com/xmlpartner/xmlbookservice/cancel_service
+
+XML Confirm Cancellation
+
+https://affiliateapisecure.agoda.com/xmlpartner/xmlbookservice/confirmcancel_service
+
+XML Send Special Request
+
+https://affiliateapisecure.agoda.com/xmlpartner/xmlbookservice/sendspecialrequest_service
+

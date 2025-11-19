@@ -1,0 +1,54 @@
+{
+    "Id": "113927",
+    "DestinationId": "7126",
+    "ResortId": "10473",
+    "Transfer": "0",
+    "RoomTypes": [
+        {
+            "RoomTypeID": "1",
+            "RoomType": "Single room",
+            "Rooms": [
+                {
+                    "Id": "21873235",
+                    "Beds": 1,
+                    "Extrabeds": 0,
+                    "Meals": null,
+                    "CancellationPolicies": null
+                }
+            ]
+        },
+        {
+            "RoomTypeID": "21",
+            "RoomType": "Twin/Double room",
+            "Rooms": [
+                {
+                    "Id": "3257614",
+                    "Beds": 2,
+                    "Extrabeds": 0,
+                    "Meals": null,
+                    "CancellationPolicies": null
+                }
+            ]
+        }
+    ],
+    "Type": "Hotel",
+    "Name": "Con D Arbon",
+    "Address1": "PLAYA DE LA LANZADA,S/N",
+    "Address2": "",
+    "ZipCode": "36960",
+    "City": "SANXENXO",
+    "State": "",
+    "Country": "Spain",
+    "CountryCode": "ES",
+    "Address": "PLAYA DE LA LANZADA,S/N  36960 SANXENXO  Spain",
+    "Headline": "Located in Sanxenxo (A Lanzada), Con D´arbon is convenient to Foxos Beach and Paris Dakart Sanxenxo",
+    "Description": "Located in Sanxenxo (A Lanzada), Con D´arbon is convenient to Foxos Beach and Paris Dakart Sanxenxo.  This hotel is within close proximity of Major Beach and Siradella Viewpoint.Rooms  Make yourself at home in one of the 124 guestrooms. Bathrooms with bathtubs are provided.  Enjoy recreation amenities such as a nightclub or take in the view from a garden.Dining  You can enjoy a meal at a restaurant serving the guests of Con D´arbon, or find a snack in a coffee shop/café. Quench your thirst with your favorite drink at a bar/lounge.Business, Other Amenities  Featured amenities include a safe deposit box at the front desk and an elevator (lift). Self parking (subject to charges) is available onsite.",
+    "Resort": "A Lanzada",
+    "Destination": "A Lanzada",
+    "Classification": "2",
+    "TimeZone": "01:00",
+    "Latitude": "42.436481475830078",
+    "Longitude": "-8.8681602478027344",
+    "Images": null,
+    "Features": null
+}

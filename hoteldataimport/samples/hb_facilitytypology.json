@@ -1,0 +1,18 @@
+{
+    "ageFromFlag": false,
+    "ageToFlag": false,
+    "amountFlag": false,
+    "appTypeFlag": false,
+    "code": 12,
+    "currencyFlag": false,
+    "dateFromFlag": false,
+    "dateToFlag": false,
+    "distanceFlag": false,
+    "feeFlag": true,
+    "indYesOrNoFlag": false,
+    "logicFlag": true,
+    "numberFlag": false,
+    "textFlag": false,
+    "timeFromFlag": false,
+    "timeToFlag": false
+}

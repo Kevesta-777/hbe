@@ -1,0 +1,48 @@
+<peticion>
+	<tipo>202</tipo>
+	<nombre></nombre>
+	<agencia></agencia>
+	<parametros>
+		<codigo_hotel>626886</codigo_hotel>
+		<nombre_cliente>Li Xing</nombre_cliente>
+		<observaciones>Sea views</observaciones>
+		<num_mensaje></num_mensaje>
+		<num_expediente>0</num_expediente>
+		<forma_pago>12</forma_pago>
+		<tipo_targeta>VISA</tipo_targeta>
+	<num_targeta>4242424242424242</num_targeta>
+		<cvv_targeta>123</cvv_targeta>
+	<mes_expiracion_targeta>10</mes_expiracion_targeta>
+	<ano_expiracion_targeta>2020</ano_expiracion_targeta>
+		<titular_targeta>LiXing</titular_targeta>
+		<email>polarislee1984@outlook.com</email>
+		<telefono>1233432535</telefono>
+		<res>
+	<lin>9+#1#VR#137.91#0#BB#OK#20190320#20190321#DO#2-0#0#0#201903071152#626886#</lin>
+	<lin>9+#1#VR#92.69#0#BB#OK#20190321#20190322#DO#2-0#0#0#201903071152#626886#</lin>
+	<ocupantes>Xing#Li#.#30@Xu#Wang#.#26@</ocupantes>
+		</res>
+	</parametros>
+</peticion>
+
+
+
+<peticion>
+	<tipo>202</tipo>
+	<nombre></nombre>
+	<agencia></agencia>
+	<parametros>
+		<codigo_hotel>626886</codigo_hotel>
+		<nombre_cliente>Li Xing</nombre_cliente>
+		<observaciones>Sea views</observaciones>
+		<num_mensaje></num_mensaje>
+		<num_expediente>0</num_expediente>
+		<forma_pago>44</forma_pago>
+		<telefono>1233432535</telefono>
+		<res>
+	<lin>9+#1#VR#137.91#0#BB#OK#20190320#20190321#DO#2-0#0#0#201903071152#626886#</lin>
+	<lin>9+#1#VR#92.69#0#BB#OK#20190321#20190322#DO#2-0#0#0#201903071152#626886#</lin>
+	<ocupantes>Xing#Li#.#30@Xu#Wang#.#26@</ocupantes>
+		</res>
+	</parametros>
+</peticion>

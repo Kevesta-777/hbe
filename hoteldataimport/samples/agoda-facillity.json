@@ -1,0 +1,107 @@
+[
+    {
+        "hotel_id": "100515",
+        "property_group_description": "Hotel Facilities",
+        "property_id": "80",
+        "property_name": "car park",
+        "property_translated_name": "car park"
+    },
+    {
+        "hotel_id": "100515",
+        "property_group_description": "Hotel Facilities",
+        "property_id": "357",
+        "property_name": "car park free of charge",
+        "property_translated_name": ""
+    },
+    {
+        "hotel_id": "100515",
+        "property_group_description": "Hotel Facilities",
+        "property_id": "5",
+        "property_name": "elevator",
+        "property_translated_name": "elevator"
+    },
+    {
+        "hotel_id": "100515",
+        "property_group_description": "Hotel Facilities",
+        "property_id": "16",
+        "property_name": "facilities for disabled guests",
+        "property_translated_name": "facilities for disabled guests"
+    },
+    {
+        "hotel_id": "100515",
+        "property_group_description": "Hotel Facilities",
+        "property_id": "351",
+        "property_name": "free breakfast",
+        "property_translated_name": ""
+    },
+    {
+        "hotel_id": "100515",
+        "property_group_description": "Hotel Facilities",
+        "property_id": "366",
+        "property_name": "free fitness center",
+        "property_translated_name": ""
+    },
+    {
+        "hotel_id": "100515",
+        "property_group_description": "Hotel Facilities",
+        "property_id": "109",
+        "property_name": "free Wi-Fi in all rooms",
+        "property_translated_name": "free Wi-Fi in all rooms"
+    },
+    {
+        "hotel_id": "100515",
+        "property_group_description": "Hotel Facilities",
+        "property_id": "8",
+        "property_name": "laundry service",
+        "property_translated_name": "laundry service"
+    },
+    {
+        "hotel_id": "100515",
+        "property_group_description": "Hotel Facilities",
+        "property_id": "24",
+        "property_name": "pets allowed",
+        "property_translated_name": "pets allowed"
+    },
+    {
+        "hotel_id": "100515",
+        "property_group_description": "Hotel Facilities",
+        "property_id": "13",
+        "property_name": "safety deposit boxes",
+        "property_translated_name": "safety deposit boxes"
+    },
+    {
+        "hotel_id": "100515",
+        "property_group_description": "Hotel Facilities",
+        "property_id": "79",
+        "property_name": "Wi-Fi in public areas",
+        "property_translated_name": "Wi-Fi in public areas"
+    },
+    {
+        "hotel_id": "100515",
+        "property_group_description": "Languages Spoken",
+        "property_id": "151",
+        "property_name": "English",
+        "property_translated_name": ""
+    },
+    {
+        "hotel_id": "100515",
+        "property_group_description": "Room Facilities",
+        "property_id": "228",
+        "property_name": "sofa",
+        "property_translated_name": ""
+    },
+    {
+        "hotel_id": "100515",
+        "property_group_description": "Sports and Recreation",
+        "property_id": "57",
+        "property_name": "fitness center",
+        "property_translated_name": "fitness center"
+    },
+    {
+        "hotel_id": "100515",
+        "property_group_description": "Sports and Recreation",
+        "property_id": "52",
+        "property_name": "indoor pool",
+        "property_translated_name": "indoor pool"
+    }
+]

@@ -1,0 +1,30 @@
+{
+    "accommodation_type": "Hotel, Hotel",
+    "area_id": "18073",
+    "child_and_extra_bed_policy": {
+        "children_age_from": "3",
+        "children_age_to": "4",
+        "children_stay_free": "False",
+        "infant_age": "2",
+        "min_guest_age": "0"
+    },
+    "city_id": "12521",
+    "continent_id": "4",
+    "country_id": "167",
+    "hotel_formerly_name": "",
+    "hotel_id": "10",
+    "hotel_name": "TRYP Malaga Alameda Hotel",
+    "hotel_url": "https://www.agoda.com/partners/partnersearch.aspx?hid=10",
+    "latitude": "36.71606",
+    "longitude": "-4.43283",
+    "nationality_restrictions": "",
+    "number_of_reviews": "17",
+    "popularity_score": "3187",
+    "rates_currency": "USD",
+    "rates_from": "146.0000",
+    "rates_from_exclusive": "133.0000",
+    "rating_average": "7.4",
+    "remark": "Please note, when booking more than 9 rooms, different policies and additional supplements may apply.",
+    "star_rating": "4",
+    "translated_name": "TRYP Malaga Alameda Hotel"
+}

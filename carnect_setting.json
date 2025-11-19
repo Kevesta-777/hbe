@@ -1,0 +1,16 @@
+{
+    "Settings": {
+        "UserName" : "Test_Room Res",
+        "Password"  : "5NiWyGtvWo",
+        "LangCountry"   : "EN",
+        "SourceCountry" : "AU",
+        "BaseEndPoint" : "https://ota2007a.micronnexus-staging.com/service.asmx",
+        "SearchAction"  : "http://www.opentravel.org/OTA/2003/05/getVehAvailRate",
+        "RateAction"       : "http://www.opentravel.org/OTA/2003/05/getVehRateRule",
+        "ReservationAction"  : "http://www.opentravel.org/OTA/2003/05/getVehReservation",
+        "RetrieveReservationAction" : "http://www.opentravel.org/OTA/2003/05/getVehRetReservation",
+        "CancelAction"             : "http://www.opentravel.org/OTA/2003/05/getVehCancelReservation",
+        "NumberOfThreads": 3,
+        "SmartTimeout"   : 10000
+    }
+}

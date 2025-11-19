@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<Request>
+    <Source>
+	<RequestorID Client="2027" EMailAddress="XML.DPLOY@ROOMRES.COM" Password="PASS"></RequestorID>
+	<RequestorPreferences Language="en" Currency="AUD" Country="AU">
+	    <RequestMode>SYNCHRONOUS</RequestMode>
+	</RequestorPreferences>
+    </Source>
+    <RequestDetails>
+	<SearchHotelPricePaxRequest>
+	    <ItemDestination DestinationType="geocode" Latitude="-33.867570" Longitude="151.208440" RadiusKm="15">
+	    </ItemDestination>
+	    <ImmediateConfirmationOnly/>
+	    <PeriodOfStay><CheckInDate>2017-05-30</CheckInDate><CheckOutDate>2017-05-31</CheckOutDate></PeriodOfStay>
+	    <IncludePriceBreakdown/>
+	    <PaxRooms><PaxRoom Adults="2" RoomIndex="1"></PaxRoom></PaxRooms></SearchHotelPricePaxRequest>
+    </RequestDetails>
+</Request>
+
+
+
+<?xml version="1.0" encoding="UTF-8" ?>
+<Request>
+<Source>
+<RequestorPreferences Language="en" Currency="AUD" Country="AU">
+<RequestMode>SYNCHRONOUS</RequestMode>
+</RequestorPreferences>
+</Source>
+<RequestDetails>
+<SearchHotelPricePaxRequest>
+<ItemDestination DestinationType="city" DestinationCode="SYD">
+</ItemDestination>
+<ImmediateConfirmationOnly/>
+<ItemCode>MER1</ItemCode>
+<PeriodOfStay><CheckInDate>2017-05-23</CheckInDate><CheckOutDate>2017-05-25</CheckOutDate></PeriodOfStay>
+<IncludePriceBreakdown/>
+<IncludeChargeConditions DateFormatResponse="true"></IncludeChargeConditions>
+<PaxRooms><PaxRoom Adults="2" RoomIndex="1"></PaxRoom></PaxRooms></SearchHotelPricePaxRequest></RequestDetails>
+</Request>
+
+
+<?xml version="1.0" encoding="UTF-8" ?>
+<Request>
+<Source>
+<RequestorID Client="2027" EMailAddress="XML.DPLOY@ROOMRES.COM" Password="PASS"></RequestorID>
+<RequestorPreferences Language="en" Currency="AUD" Country="AU">
+<RequestMode>SYNCHRONOUS</RequestMode>
+</RequestorPreferences>
+</Source>
+<RequestDetails>
+<SearchHotelPricePaxRequest>
+<ItemDestination DestinationType="city" DestinationCode="SYD">
+</ItemDestination>
+<ImmediateConfirmationOnly/>
+<ItemCodes>
+<ItemCode>CHI</ItemCode>
+<ItemCode>MER1</ItemCode>
+</ItemCodes>
+<PeriodOfStay><CheckInDate>2017-05-23</CheckInDate><CheckOutDate>2017-05-25</CheckOutDate></PeriodOfStay>
+<IncludePriceBreakdown/>
+<IncludeChargeConditions DateFormatResponse="true"></IncludeChargeConditions>
+<PaxRooms><PaxRoom Adults="2" RoomIndex="1"></PaxRoom></PaxRooms></SearchHotelPricePaxRequest></RequestDetails>
+</Request> 
+
+
+<Request>
+	<Source>
+		<RequestorID Client="2027" EMailAddress="XML.DPLOY@ROOMRES.COM" Password="PASS"></RequestorID>
+		<RequestorPreferences Language="en" Currency="AUD" Country="au">
+			<RequestMode>SYNCHRONOUS</RequestMode>
+		</RequestorPreferences>
+	</Source>
+	<RequestDetails>
+		<SearchHotelPricePaxRequest>
+			<ItemDestination DestinationType="city" DestinationCode="SYD"></ItemDestination>
+			<ImmediateConfirmationOnly></ImmediateConfirmationOnly>
+			<ItemCodes>
+				<ItemCode>SYD;MAC</ItemCode>
+				<ItemCode>SYD;MAC2</ItemCode>
+				<ItemCode>SYD;MAC3</ItemCode>
+				<ItemCode>SYD;MAC4</ItemCode>
+				<ItemCode>SYD;MAC5</ItemCode>
+				<ItemCode>SYD;MAC6</ItemCode>
+			</ItemCodes>
+			<PeriodOfStay>
+				<CheckInDate>2017-06-01</CheckInDate>
+				<CheckOutDate>2017-06-03</CheckOutDate>
+			</PeriodOfStay>
+			<IncludePriceBreakdown></IncludePriceBreakdown>
+			<IncludeChargeConditions DateFormatResponse="true"></IncludeChargeConditions>
+			<PaxRooms>
+				<PaxRoom Adults="2" RoomIndex="1"></PaxRoom>
+			</PaxRooms>
+		</SearchHotelPricePaxRequest>
+	</RequestDetails>
+</Request>
+
+
+
+Post https://interface.demo.gta-travel.com/wbsapi/RequestListenerServlet: net/http: TLS handshake timeout
+
+
+<Request>
+<Source>
+<RequestorID Client="2027" EMailAddress="XML.DPLOY@ROOMRES.COM" Password="PASS"></RequestorID>
+<RequestorPreferences Language="en" Currency="AUD" Country="AU">
+<RequestMode>SYNCHRONOUS</RequestMode>
+</RequestorPreferences>
+</Source>
+<RequestDetails>
+<SearchHotelPricePaxRequest>
+<ItemDestination DestinationType="city" DestinationCode="SYD">
+</ItemDestination>
+<ImmediateConfirmationOnly/>
+<ItemCodes>
+<ItemCode>CHI</ItemCode>
+<ItemCode>MER1</ItemCode>
+</ItemCodes>
+<PeriodOfStay><CheckInDate>2017-05-23</CheckInDate><CheckOutDate>2017-05-25</CheckOutDate></PeriodOfStay>
+<IncludePriceBreakdown/>
+<IncludeChargeConditions DateFormatResponse="true"></IncludeChargeConditions>
+<PaxRooms><PaxRoom Adults="2" RoomIndex="1"></PaxRoom><PaxRoom Adults="2" RoomIndex="2"></PaxRoom></PaxRooms></SearchHotelPricePaxRequest></RequestDetails>
+</Request> 
+
+
+
+
+curl -i -X POST https://origin-rs.gta-travel.com/wbsapi/RequestListenerServlet  -H "Content-Type: text/xml; charset=UTF-8" --data-binary request
+
+
+    protected function construct_request($request_name, BaseModel $request)
+    {
+        $req = [
+          'Request' => [
+            'Source' => [
+              'RequestorID' => [
+                '@Client' => $this->cid,
+                '@EMailAddress' => $this->email,
+                '@Password' => $this->password,
+              ],
+              'RequestorPreferences' => [
+                '@Language' => $this->language,
+                '@Currency' => $this->currency_code,
+                '@Country' => strtoupper($this->country),
+                'RequestMode' => $this->request_mode,
+              ],
+            ],
+            'RequestDetails' => [
+              $request_name => $request->jsonSerialize(),
+            ],
+          ],
+        ];
+        $mappings = $request->xmlMappings();
+        $xml = XmlSerializer::xmlFromArray($req, $mappings);
+        return XmlSerializer::convertCdata($xml);
+    }
+
+    // Mask sensitive fields from log for PCI compliance
+    protected function logRequest($request)
+    {
+      $request = preg_replace('@\<RequestorID Client="([0-9]+)" EMailAddress="([^"]+)" Password="([^"]+)"\>\</RequestorID\>@','', $request);
+      Log::info($request);
+    }

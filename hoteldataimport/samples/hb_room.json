@@ -1,0 +1,17 @@
+{
+    "characteristic": "1B",
+    "characteristicDescription": {
+        "content": "ONE BED"
+    },
+    "code": "APT.1B",
+    "description": "APARTMENT ONE BED",
+    "maxAdults": 5,
+    "maxChildren": 3,
+    "maxPax": 5,
+    "minAdults": 1,
+    "minPax": 0,
+    "type": "APT",
+    "typeDescription": {
+        "content": "APARTMENT"
+    }
+}

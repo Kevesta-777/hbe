@@ -1,0 +1,946 @@
+{
+    "accommodationTypeCode": "HOTEL",
+    "address": {
+        "content": "AV. IGNACIO VALLARTA,24  "
+    },
+    "boardCodes": [
+        "RO"
+    ],
+    "categoryCode": "3EST",
+    "categoryGroupCode": "GRUPO3",
+    "chainCode": "SEVIL",
+    "city": {
+        "content": "MEXICO D.F."
+    },
+    "code": 75355,
+    "coordinates": {
+        "latitude": 19.434446,
+        "longitude": -99.155747
+    },
+    "countryCode": "MX",
+    "destinationCode": "MDF",
+    "email": "reservaciones@corinto.com.mx",
+    "facilities": [
+        {
+            "facilityCode": 20,
+            "facilityGroupCode": 10,
+            "number": 1976,
+            "order": 1
+        },
+        {
+            "facilityCode": 70,
+            "facilityGroupCode": 10,
+            "indYesOrNo": false,
+            "number": 155,
+            "order": 1
+        },
+        {
+            "facilityCode": 50,
+            "facilityGroupCode": 10,
+            "number": 9,
+            "order": 1
+        },
+        {
+            "facilityCode": 60,
+            "facilityGroupCode": 10,
+            "number": 9,
+            "order": 1
+        },
+        {
+            "facilityCode": 80,
+            "facilityGroupCode": 10,
+            "number": 67,
+            "order": 1
+        },
+        {
+            "facilityCode": 90,
+            "facilityGroupCode": 10,
+            "number": 80,
+            "order": 1
+        },
+        {
+            "facilityCode": 95,
+            "facilityGroupCode": 10,
+            "number": 8,
+            "order": 1
+        },
+        {
+            "facilityCode": 56,
+            "facilityGroupCode": 10,
+            "indYesOrNo": false,
+            "order": 1
+        },
+        {
+            "facilityCode": 10,
+            "facilityGroupCode": 20,
+            "indLogic": true,
+            "order": 1
+        },
+        {
+            "facilityCode": 10,
+            "facilityGroupCode": 30,
+            "indLogic": true,
+            "order": 1
+        },
+        {
+            "facilityCode": 50,
+            "facilityGroupCode": 30,
+            "indLogic": true,
+            "order": 1
+        },
+        {
+            "facilityCode": 60,
+            "facilityGroupCode": 30,
+            "indLogic": true,
+            "order": 1
+        },
+        {
+            "distance": 2000,
+            "facilityCode": 10,
+            "facilityGroupCode": 40,
+            "order": 1
+        },
+        {
+            "distance": 7000,
+            "facilityCode": 145,
+            "facilityGroupCode": 40,
+            "order": 1
+        },
+        {
+            "distance": 500,
+            "facilityCode": 20,
+            "facilityGroupCode": 40,
+            "order": 1
+        },
+        {
+            "distance": 5000,
+            "facilityCode": 80,
+            "facilityGroupCode": 40,
+            "order": 1
+        },
+        {
+            "facilityCode": 10,
+            "facilityGroupCode": 60,
+            "indLogic": true,
+            "order": 1
+        },
+        {
+            "facilityCode": 20,
+            "facilityGroupCode": 60,
+            "indLogic": true,
+            "order": 1
+        },
+        {
+            "facilityCode": 50,
+            "facilityGroupCode": 60,
+            "indLogic": true,
+            "order": 1
+        },
+        {
+            "facilityCode": 147,
+            "facilityGroupCode": 60,
+            "indLogic": true,
+            "order": 1
+        },
+        {
+            "facilityCode": 170,
+            "facilityGroupCode": 60,
+            "indLogic": true,
+            "order": 1
+        },
+        {
+            "facilityCode": 190,
+            "facilityGroupCode": 60,
+            "indLogic": true,
+            "order": 1
+        },
+        {
+            "facilityCode": 535,
+            "facilityGroupCode": 70,
+            "indFee": false,
+            "indYesOrNo": false,
+            "order": 1
+        },
+        {
+            "facilityCode": 540,
+            "facilityGroupCode": 70,
+            "indFee": false,
+            "indYesOrNo": false,
+            "order": 1
+        },
+        {
+            "facilityCode": 295,
+            "facilityGroupCode": 70,
+            "indYesOrNo": false,
+            "order": 1
+        },
+        {
+            "facilityCode": 320,
+            "facilityGroupCode": 70,
+            "indFee": false,
+            "indYesOrNo": false,
+            "order": 1
+        },
+        {
+            "facilityCode": 330,
+            "facilityGroupCode": 70,
+            "indFee": false,
+            "indYesOrNo": false,
+            "order": 1
+        },
+        {
+            "facilityCode": 30,
+            "facilityGroupCode": 70,
+            "indYesOrNo": true,
+            "order": 1
+        },
+        {
+            "facilityCode": 260,
+            "facilityGroupCode": 70,
+            "order": 1,
+            "timeFrom": "15:00:00"
+        },
+        {
+            "facilityCode": 390,
+            "facilityGroupCode": 70,
+            "order": 1,
+            "timeTo": "13:00:00"
+        },
+        {
+            "facilityCode": 240,
+            "facilityGroupCode": 70,
+            "indLogic": true,
+            "order": 1
+        },
+        {
+            "facilityCode": 250,
+            "facilityGroupCode": 70,
+            "indFee": false,
+            "indYesOrNo": true,
+            "order": 1
+        },
+        {
+            "facilityCode": 550,
+            "facilityGroupCode": 70,
+            "indFee": false,
+            "indYesOrNo": true,
+            "order": 1
+        },
+        {
+            "facilityCode": 270,
+            "facilityGroupCode": 70,
+            "indFee": false,
+            "indLogic": true,
+            "order": 1
+        },
+        {
+            "facilityCode": 280,
+            "facilityGroupCode": 70,
+            "indFee": false,
+            "indLogic": true,
+            "order": 1
+        },
+        {
+            "facilityCode": 290,
+            "facilityGroupCode": 70,
+            "indFee": false,
+            "indLogic": true,
+            "order": 1
+        },
+        {
+            "facilityCode": 525,
+            "facilityGroupCode": 70,
+            "indLogic": true,
+            "order": 1
+        },
+        {
+            "facilityCode": 12,
+            "facilityGroupCode": 70,
+            "indLogic": true,
+            "order": 1
+        },
+        {
+            "facilityCode": 40,
+            "facilityGroupCode": 70,
+            "indFee": false,
+            "indLogic": true,
+            "order": 1
+        },
+        {
+            "facilityCode": 60,
+            "facilityGroupCode": 70,
+            "indFee": false,
+            "indLogic": true,
+            "order": 1
+        },
+        {
+            "facilityCode": 70,
+            "facilityGroupCode": 70,
+            "indLogic": true,
+            "order": 1
+        },
+        {
+            "facilityCode": 125,
+            "facilityGroupCode": 70,
+            "indLogic": true,
+            "order": 1
+        },
+        {
+            "facilityCode": 130,
+            "facilityGroupCode": 71,
+            "indLogic": true,
+            "order": 1
+        },
+        {
+            "facilityCode": 200,
+            "facilityGroupCode": 71,
+            "indLogic": true,
+            "number": 1,
+            "order": 1
+        },
+        {
+            "facilityCode": 220,
+            "facilityGroupCode": 71,
+            "indLogic": true,
+            "order": 1
+        },
+        {
+            "facilityCode": 170,
+            "facilityGroupCode": 72,
+            "indLogic": true,
+            "number": 1,
+            "order": 1
+        },
+        {
+            "facilityCode": 363,
+            "facilityGroupCode": 73,
+            "number": 1,
+            "order": 1
+        },
+        {
+            "facilityCode": 395,
+            "facilityGroupCode": 73,
+            "indFee": false,
+            "indLogic": true,
+            "order": 1
+        },
+        {
+            "facilityCode": 40,
+            "facilityGroupCode": 80,
+            "indLogic": true,
+            "order": 1,
+            "timeFrom": "07:00:00",
+            "timeTo": "11:30:00"
+        },
+        {
+            "facilityCode": 30,
+            "facilityGroupCode": 80,
+            "indLogic": true,
+            "order": 1
+        },
+        {
+            "facilityCode": 60,
+            "facilityGroupCode": 80,
+            "indLogic": true,
+            "order": 1
+        },
+        {
+            "facilityCode": 70,
+            "facilityGroupCode": 80,
+            "indLogic": true,
+            "order": 1
+        },
+        {
+            "facilityCode": 90,
+            "facilityGroupCode": 80,
+            "indLogic": true,
+            "order": 1
+        },
+        {
+            "facilityCode": 100,
+            "facilityGroupCode": 80,
+            "indLogic": true,
+            "order": 1
+        }
+    ],
+    "images": [
+        {
+            "imageTypeCode": "RES",
+            "order": 1,
+            "path": "07/075355/075355a_hb_r_001.jpg"
+        },
+        {
+            "characteristicCode": "ST",
+            "imageTypeCode": "HAB",
+            "order": 11,
+            "path": "07/075355/075355a_hb_ro_011.jpg",
+            "roomCode": "TPL.ST",
+            "roomType": "TPL"
+        },
+        {
+            "imageTypeCode": "TER",
+            "order": 1,
+            "path": "07/075355/075355a_hb_t_001.jpg"
+        },
+        {
+            "imageTypeCode": "GEN",
+            "order": 12,
+            "path": "07/075355/075355a_hb_a_012.jpg"
+        },
+        {
+            "imageTypeCode": "TER",
+            "order": 2,
+            "path": "07/075355/075355a_hb_t_002.jpg"
+        },
+        {
+            "imageTypeCode": "GEN",
+            "order": 13,
+            "path": "07/075355/075355a_hb_a_013.jpg"
+        },
+        {
+            "imageTypeCode": "PIS",
+            "order": 6,
+            "path": "07/075355/075355a_hb_p_006.jpg"
+        },
+        {
+            "imageTypeCode": "PIS",
+            "order": 5,
+            "path": "07/075355/075355a_hb_p_005.jpg"
+        },
+        {
+            "characteristicCode": "ST",
+            "imageTypeCode": "HAB",
+            "order": 8,
+            "path": "07/075355/075355a_hb_ro_008.jpg",
+            "roomCode": "SGL.ST",
+            "roomType": "SGL"
+        },
+        {
+            "characteristicCode": "ST",
+            "imageTypeCode": "HAB",
+            "order": 7,
+            "path": "07/075355/075355a_hb_ro_007.jpg",
+            "roomCode": "SGL.ST",
+            "roomType": "SGL"
+        },
+        {
+            "characteristicCode": "SU",
+            "imageTypeCode": "HAB",
+            "order": 9,
+            "path": "07/075355/075355a_hb_ro_009.jpg",
+            "roomCode": "SGL.SU",
+            "roomType": "SGL"
+        },
+        {
+            "characteristicCode": "2D-SU",
+            "imageTypeCode": "HAB",
+            "order": 5,
+            "path": "07/075355/075355a_hb_ro_005.jpg",
+            "roomCode": "DBL.2D-SU",
+            "roomType": "DBL"
+        },
+        {
+            "characteristicCode": "2D-SU",
+            "imageTypeCode": "HAB",
+            "order": 6,
+            "path": "07/075355/075355a_hb_ro_006.jpg",
+            "roomCode": "DBL.2D-SU",
+            "roomType": "DBL"
+        },
+        {
+            "imageTypeCode": "COM",
+            "order": 3,
+            "path": "07/075355/075355a_hb_l_003.jpg"
+        },
+        {
+            "characteristicCode": "2D-SU",
+            "imageTypeCode": "HAB",
+            "order": 4,
+            "path": "07/075355/075355a_hb_ro_004.jpg",
+            "roomCode": "DBL.2D-SU",
+            "roomType": "DBL"
+        },
+        {
+            "characteristicCode": "SU",
+            "imageTypeCode": "HAB",
+            "order": 10,
+            "path": "07/075355/075355a_hb_ro_010.jpg",
+            "roomCode": "SGL.SU",
+            "roomType": "SGL"
+        },
+        {
+            "characteristicCode": "ST",
+            "imageTypeCode": "HAB",
+            "order": 1,
+            "path": "07/075355/075355a_hb_ro_001.jpg",
+            "roomCode": "DBL.ST",
+            "roomType": "DBL"
+        },
+        {
+            "characteristicCode": "ST",
+            "imageTypeCode": "HAB",
+            "order": 2,
+            "path": "07/075355/075355a_hb_ro_002.jpg",
+            "roomCode": "DBL.ST",
+            "roomType": "DBL"
+        },
+        {
+            "characteristicCode": "ST",
+            "imageTypeCode": "HAB",
+            "order": 3,
+            "path": "07/075355/075355a_hb_ro_003.jpg",
+            "roomCode": "DBL.ST",
+            "roomType": "DBL"
+        },
+        {
+            "imageTypeCode": "COM",
+            "order": 5,
+            "path": "07/075355/075355a_hb_l_005.jpg"
+        },
+        {
+            "imageTypeCode": "COM",
+            "order": 4,
+            "path": "07/075355/075355a_hb_l_004.jpg"
+        },
+        {
+            "imageTypeCode": "CON",
+            "order": 6,
+            "path": "07/075355/075355a_hb_k_006.jpg"
+        },
+        {
+            "imageTypeCode": "CON",
+            "order": 5,
+            "path": "07/075355/075355a_hb_k_005.jpg"
+        }
+    ],
+    "interestPoints": [
+        {
+            "distance": "4000",
+            "facilityCode": 30,
+            "facilityGroupCode": 100,
+            "order": 1,
+            "poiName": "Centro Historico"
+        },
+        {
+            "distance": "3000",
+            "facilityCode": 10,
+            "facilityGroupCode": 100,
+            "order": 1,
+            "poiName": "Museo de Antropologia"
+        },
+        {
+            "distance": "5000",
+            "facilityCode": 20,
+            "facilityGroupCode": 100,
+            "order": 1,
+            "poiName": "Basilica de Guadalupe"
+        },
+        {
+            "distance": "1500",
+            "facilityCode": 40,
+            "facilityGroupCode": 100,
+            "order": 1,
+            "poiName": "Palacio deBellas Artes"
+        }
+    ],
+    "name": {
+        "content": "Corinto"
+    },
+    "phones": [
+        {
+            "phoneNumber": "55666555",
+            "phoneType": "PHONEBOOKING"
+        },
+        {
+            "phoneNumber": "5555669711",
+            "phoneType": "PHONEHOTEL"
+        },
+        {
+            "phoneNumber": "5555466888",
+            "phoneType": "FAXNUMBER"
+        }
+    ],
+    "postalCode": "06030",
+    "rooms": [
+        {
+            "characteristicCode": "2D",
+            "roomCode": "DBL.2D",
+            "roomType": "DBL"
+        },
+        {
+            "characteristicCode": "2D-SU",
+            "roomCode": "DBL.2D-SU",
+            "roomFacilities": [
+                {
+                    "facilityCode": 275,
+                    "facilityGroupCode": 60,
+                    "indFee": false,
+                    "indYesOrNo": false
+                },
+                {
+                    "facilityCode": 289,
+                    "facilityGroupCode": 60,
+                    "indLogic": true
+                },
+                {
+                    "facilityCode": 40,
+                    "facilityGroupCode": 60,
+                    "indLogic": true
+                },
+                {
+                    "facilityCode": 264,
+                    "facilityGroupCode": 60,
+                    "indFee": false,
+                    "indYesOrNo": false
+                },
+                {
+                    "facilityCode": 220,
+                    "facilityGroupCode": 60,
+                    "indYesOrNo": false
+                },
+                {
+                    "facilityCode": 250,
+                    "facilityGroupCode": 60,
+                    "indYesOrNo": false
+                },
+                {
+                    "facilityCode": 100,
+                    "facilityGroupCode": 60,
+                    "indFee": false,
+                    "indYesOrNo": true
+                },
+                {
+                    "facilityCode": 260,
+                    "facilityGroupCode": 60,
+                    "indYesOrNo": false
+                },
+                {
+                    "facilityCode": 298,
+                    "facilityGroupCode": 60,
+                    "indYesOrNo": true,
+                    "number": 2
+                },
+                {
+                    "facilityCode": 287,
+                    "facilityGroupCode": 60,
+                    "indYesOrNo": false
+                },
+                {
+                    "facilityCode": 295,
+                    "facilityGroupCode": 60,
+                    "indYesOrNo": true,
+                    "number": 15
+                },
+                {
+                    "facilityCode": 80,
+                    "facilityGroupCode": 60,
+                    "indLogic": false
+                },
+                {
+                    "facilityCode": 261,
+                    "facilityGroupCode": 60,
+                    "indFee": false,
+                    "indYesOrNo": true
+                },
+                {
+                    "facilityCode": 55,
+                    "facilityGroupCode": 60,
+                    "indFee": false,
+                    "indLogic": false
+                }
+            ],
+            "roomStays": [
+                {
+                    "description": "Bed room",
+                    "order": "2",
+                    "stayType": "BED"
+                },
+                {
+                    "description": "Bed room",
+                    "order": "1",
+                    "stayType": "BED"
+                }
+            ],
+            "roomType": "DBL"
+        },
+        {
+            "characteristicCode": "ST",
+            "roomCode": "DBL.ST",
+            "roomFacilities": [
+                {
+                    "facilityCode": 295,
+                    "facilityGroupCode": 60,
+                    "indYesOrNo": true,
+                    "number": 11
+                },
+                {
+                    "facilityCode": 100,
+                    "facilityGroupCode": 60,
+                    "indFee": false,
+                    "indYesOrNo": true
+                },
+                {
+                    "facilityCode": 264,
+                    "facilityGroupCode": 60,
+                    "indFee": false,
+                    "indYesOrNo": false
+                },
+                {
+                    "facilityCode": 80,
+                    "facilityGroupCode": 60,
+                    "indLogic": true
+                },
+                {
+                    "facilityCode": 261,
+                    "facilityGroupCode": 60,
+                    "indFee": false,
+                    "indYesOrNo": true
+                },
+                {
+                    "facilityCode": 55,
+                    "facilityGroupCode": 60,
+                    "indFee": false,
+                    "indLogic": true
+                },
+                {
+                    "facilityCode": 250,
+                    "facilityGroupCode": 60,
+                    "indYesOrNo": false
+                },
+                {
+                    "facilityCode": 287,
+                    "facilityGroupCode": 60,
+                    "indYesOrNo": false
+                },
+                {
+                    "facilityCode": 220,
+                    "facilityGroupCode": 60,
+                    "indYesOrNo": false
+                },
+                {
+                    "facilityCode": 298,
+                    "facilityGroupCode": 60,
+                    "indYesOrNo": true,
+                    "number": 2
+                },
+                {
+                    "facilityCode": 200,
+                    "facilityGroupCode": 60,
+                    "indFee": false,
+                    "indLogic": true
+                },
+                {
+                    "facilityCode": 275,
+                    "facilityGroupCode": 60,
+                    "indFee": false,
+                    "indYesOrNo": false
+                },
+                {
+                    "facilityCode": 260,
+                    "facilityGroupCode": 60,
+                    "indYesOrNo": false
+                }
+            ],
+            "roomStays": [
+                {
+                    "description": "Bed room",
+                    "order": "1",
+                    "roomStayFacilities": [
+                        {
+                            "facilityCode": 150,
+                            "facilityGroupCode": 61,
+                            "number": 1
+                        }
+                    ],
+                    "stayType": "BED"
+                },
+                {
+                    "description": "Bed room",
+                    "order": "2",
+                    "stayType": "BED"
+                }
+            ],
+            "roomType": "DBL"
+        },
+        {
+            "characteristicCode": "SU",
+            "roomCode": "DBL.SU",
+            "roomType": "DBL"
+        },
+        {
+            "characteristicCode": "SU",
+            "roomCode": "DBT.SU",
+            "roomType": "DBT"
+        },
+        {
+            "characteristicCode": "ST",
+            "roomCode": "FAM.ST",
+            "roomType": "FAM"
+        },
+        {
+            "characteristicCode": "2D-SU",
+            "roomCode": "ROO.2D-SU",
+            "roomType": "ROO"
+        },
+        {
+            "characteristicCode": "EY",
+            "roomCode": "ROO.EY",
+            "roomType": "ROO"
+        },
+        {
+            "characteristicCode": "ST",
+            "roomCode": "ROO.ST",
+            "roomType": "ROO"
+        },
+        {
+            "characteristicCode": "SU",
+            "roomCode": "ROO.SU",
+            "roomType": "ROO"
+        },
+        {
+            "characteristicCode": "2D-SU",
+            "roomCode": "SGL.2D-SU",
+            "roomFacilities": [
+                {
+                    "facilityCode": 250,
+                    "facilityGroupCode": 60,
+                    "indYesOrNo": true
+                },
+                {
+                    "facilityCode": 80,
+                    "facilityGroupCode": 60,
+                    "indLogic": true
+                },
+                {
+                    "facilityCode": 55,
+                    "facilityGroupCode": 60,
+                    "indFee": false,
+                    "indLogic": true
+                }
+            ],
+            "roomType": "SGL"
+        },
+        {
+            "characteristicCode": "ST",
+            "roomCode": "SGL.ST",
+            "roomFacilities": [
+                {
+                    "facilityCode": 250,
+                    "facilityGroupCode": 60,
+                    "indYesOrNo": true
+                },
+                {
+                    "facilityCode": 55,
+                    "facilityGroupCode": 60,
+                    "indFee": false,
+                    "indLogic": true
+                },
+                {
+                    "facilityCode": 80,
+                    "facilityGroupCode": 60,
+                    "indLogic": true
+                }
+            ],
+            "roomStays": [
+                {
+                    "description": "Bed room",
+                    "order": "1",
+                    "roomStayFacilities": [
+                        {
+                            "facilityCode": 155,
+                            "facilityGroupCode": 61,
+                            "number": 1
+                        },
+                        {
+                            "facilityCode": 150,
+                            "facilityGroupCode": 61,
+                            "number": 1
+                        }
+                    ],
+                    "stayType": "BED"
+                }
+            ],
+            "roomType": "SGL"
+        },
+        {
+            "characteristicCode": "SU",
+            "roomCode": "SGL.SU",
+            "roomFacilities": [
+                {
+                    "facilityCode": 80,
+                    "facilityGroupCode": 60,
+                    "indLogic": true
+                },
+                {
+                    "facilityCode": 250,
+                    "facilityGroupCode": 60,
+                    "indYesOrNo": true
+                },
+                {
+                    "facilityCode": 55,
+                    "facilityGroupCode": 60,
+                    "indFee": false,
+                    "indLogic": true
+                }
+            ],
+            "roomType": "SGL"
+        },
+        {
+            "characteristicCode": "ST",
+            "roomCode": "TPL.ST",
+            "roomFacilities": [
+                {
+                    "facilityCode": 250,
+                    "facilityGroupCode": 60,
+                    "indYesOrNo": true
+                },
+                {
+                    "facilityCode": 55,
+                    "facilityGroupCode": 60,
+                    "indFee": false,
+                    "indLogic": true
+                },
+                {
+                    "facilityCode": 80,
+                    "facilityGroupCode": 60,
+                    "indLogic": true
+                }
+            ],
+            "roomStays": [
+                {
+                    "description": "Bed room",
+                    "order": "1",
+                    "roomStayFacilities": [
+                        {
+                            "facilityCode": 155,
+                            "facilityGroupCode": 61,
+                            "number": 1
+                        },
+                        {
+                            "facilityCode": 150,
+                            "facilityGroupCode": 61,
+                            "number": 1
+                        }
+                    ],
+                    "stayType": "BED"
+                }
+            ],
+            "roomType": "TPL"
+        }
+    ],
+    "segmentCodes": [
+        34
+    ],
+    "web": "www.corinto.com.mx",
+    "wildcards": [
+        {
+            "characteristicCode": "SU",
+            "hotelRoomDescription": {
+                "content": "Superior Una Cama"
+            },
+            "roomCode": "SGL",
+            "roomType": "SGL.SU"
+        }
+    ],
+    "zoneCode": 10
+}

@@ -1,0 +1,56 @@
+1) need to hide roomrate as a part of room key :  apply markup or just remove it
+
+-- 2) original room rate is also a part of booking data ( comissions etc ),  it is  hidden by the header but it is not relable
+
+3) currently there is a fixed margin for agoda,   nedd to get it from db
+
+--4) hotel remarks to load into database 
+--5) hotel roomtype capacies to load into db and read from HBE
+--9) child and extrabed policy in hotel remarks 
+
+--6) bookkking confirmation flow
+
+7) cancellaiton and special requests 
+
+-- 8) booking list & abd booking details
+
+-- 10) special requests in voucher 
+
+-- 11) ExtraChagres - Mandatory -> move to Booking cost 
+
+13) Load Countries of Residency into database
+
+14) populate cancellation reasons
+
+12) to reduce rate of requests per hour on datafeed  ,  5kper hour in Prod , 50k for now
+
+14) Cancel Reason is not working
+
+-- 15) Max Pax is not displayed ?
+
+-- 16) Resort fee to be payed in hotel to be displayed in hotel remark on a voucher
+
+17) Bandos Maldives | North Male Atoll, Bandos Island, 08480, MV
+hotel has cheaper more expensive without breakfast than with B ???? why ??
+
+ <Benefit id="55">
+     <Name>All Inclusive</Name>
+     <Translation>All Inclusive</Translation>
+ </Benefit>
+
+All Inclusive ,   should it be in a breakfast category ?
+
+
+-- 18) Import Properties files into staging-internal
+
+
+
+card :
+
+Valid : 0418
+type : AmericanExpress
+3760 875950 51007
+NICHOLAS BRYANT
+BANK: AMERICAN EXPRESS
+CVC : 8499
+

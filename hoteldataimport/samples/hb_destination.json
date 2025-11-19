@@ -1,0 +1,18 @@
+{
+    "code": "A1D",
+    "countryCode": "DZ",
+    "groupZones": [],
+    "isoCode": "DZ",
+    "name": {
+        "content": "Adrar"
+    },
+    "zones": [
+        {
+            "description": {
+                "content": "Timomoun"
+            },
+            "name": "Timimoun",
+            "zoneCode": 1
+        }
+    ]
+}

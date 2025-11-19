@@ -1,0 +1,228 @@
+{
+    "City": {
+        "Value": "Guimaraes",
+        "Code": "GUIM"
+    },
+    "Copyright": "© GTA 2013",
+    "HotelInformation": {
+        "AddressLines": {
+            "AddressLine1": "LARGO A. L DE CARVALHO",
+            "AddressLine2": "4800 - 153 GUIMARAES",
+            "AddressLine3": "PORTUGAL",
+            "EmailAddress": "reservas@hoteltoural.com",
+            "Fax": "351-253-517149",
+            "Telephone": "351-253-517184",
+            "WebSite": "WWW.HOTELTOURAL.COM"
+        },
+        "AreaDetails": {
+            "AreaDetail": [
+                "50 kms to the nearest airport (francisco sá carneiro airport)",
+                "1 km to the nearest station (guimaraes)",
+                "2 minute walk to the nearest bus stop"
+            ]
+        },
+        "Category": "First Class Traditional Hotel",
+        "Facilities": {
+            "Facility": [
+                {
+                    "Value": "Medium sized lobby",
+                    "Code": "*LS"
+                },
+                {
+                    "Value": "Earliest check-in at 13:00",
+                    "Code": "*EC"
+                },
+                {
+                    "Value": "2 lifts",
+                    "Code": "*LF"
+                },
+                {
+                    "Value": "Porterage",
+                    "Code": "*PT"
+                },
+                {
+                    "Value": "Room Service from 17:00 to 23:00",
+                    "Code": "*RS"
+                },
+                {
+                    "Value": "3 floors",
+                    "Code": "*FL"
+                },
+                {
+                    "Value": "Laundry facilities",
+                    "Code": "*LY"
+                }
+            ]
+        },
+        "GeoCodes": {
+            "Latitude": "41.442067000000000",
+            "Longitude": "-8.294544000000000"
+        },
+        "Links": {
+            "ImageLinks": {
+                "ImageLink": [
+                    {
+                        "Height": "270",
+                        "Width": "360",
+                        "Image": "http://images.gta-travel.com/HH/Images/P/GUIM/GUIM-TOU-1.jpg",
+                        "Text": "Lobby",
+                        "ThumbNail": "http://images.gta-travel.com/HH/Images/P/GUIMth/GUIM-TOU-1.jpg"
+                    },
+                    {
+                        "Height": "270",
+                        "Width": "360",
+                        "Image": "http://images.gta-travel.com/HH/Images/P/GUIM/GUIM-TOU-2.jpg",
+                        "Text": "Lobby",
+                        "ThumbNail": "http://images.gta-travel.com/HH/Images/P/GUIMth/GUIM-TOU-2.jpg"
+                    },
+                    {
+                        "Height": "270",
+                        "Width": "360",
+                        "Image": "http://images.gta-travel.com/HH/Images/P/GUIM/GUIM-TOU-3.jpg",
+                        "Text": "Other",
+                        "ThumbNail": "http://images.gta-travel.com/HH/Images/P/GUIMth/GUIM-TOU-3.jpg"
+                    },
+                    {
+                        "Height": "270",
+                        "Width": "360",
+                        "Image": "http://images.gta-travel.com/HH/Images/P/GUIM/GUIM-TOU-4.jpg",
+                        "Text": "Guest Room",
+                        "ThumbNail": "http://images.gta-travel.com/HH/Images/P/GUIMth/GUIM-TOU-4.jpg"
+                    },
+                    {
+                        "Height": "270",
+                        "Width": "360",
+                        "Image": "http://images.gta-travel.com/HH/Images/P/GUIM/GUIM-TOU-5.jpg",
+                        "Text": "Other",
+                        "ThumbNail": "http://images.gta-travel.com/HH/Images/P/GUIMth/GUIM-TOU-5.jpg"
+                    },
+                    {
+                        "Height": "270",
+                        "Width": "360",
+                        "Image": "http://images.gta-travel.com/HH/Images/P/GUIM/GUIM-TOU-6.jpg",
+                        "Text": "Bar/Lounge",
+                        "ThumbNail": "http://images.gta-travel.com/HH/Images/P/GUIMth/GUIM-TOU-6.jpg"
+                    }
+                ]
+            },
+            "MapLinks": {
+                "MapPageLink": "http://interface.gta-travel.com/gtaxml/IMapLink.jsp?prov=3\u0026cty=GUIM\u0026itm=TOU\u0026typ=HH"
+            }
+        },
+        "Reports": {
+            "Report": [
+                {
+                    "Value": "The hotel is located in the historical centre of Guimaraes, close to the main historical sights, restaurants and bars.",
+                    "Type": "location"
+                },
+                {
+                    "Value": "All the rooms are medium in size and have all private facilities, telephone, colour television, mini-bar, safe box and hair-dryer.",
+                    "Type": "rooms"
+                },
+                {
+                    "Value": "The restaurant offers a wide choice of typical Portuguese dishes and international.",
+                    "Type": "restaurant"
+                },
+                {
+                    "Value": "Traditional.",
+                    "Type": "exterior"
+                },
+                {
+                    "Value": "Medium size leading a setting area.",
+                    "Type": "lobby"
+                },
+                {
+                    "Value": "This is a typical family run hotel, located in the centre of the beautiful world heritage town of Guimaraes. \n\n03.09 mp",
+                    "Type": "general"
+                }
+            ]
+        },
+        "RoomCategories": {
+            "RoomCategory": {
+                "Id": "001:TOU",
+                "Description": "Standard",
+                "RoomDescription": "All the rooms are medium in size and have all private facilities, telephone, colour television, mini-bar, safe box and hair-dryer."
+            }
+        },
+        "RoomFacilities": {
+            "Facility": [
+                {
+                    "Value": "Connection for laptop",
+                    "Code": "*LT"
+                },
+                {
+                    "Value": "Air conditioning",
+                    "Code": "*AC"
+                },
+                {
+                    "Value": "Television",
+                    "Code": "*TV"
+                },
+                {
+                    "Value": "Satellite television",
+                    "Code": "*SV"
+                },
+                {
+                    "Value": "Direct dial phone",
+                    "Code": "*DD"
+                },
+                {
+                    "Value": "Mini bar",
+                    "Code": "*MB"
+                },
+                {
+                    "Value": "Hairdryer",
+                    "Code": "*HD"
+                },
+                {
+                    "Value": "Automatic wake-up call",
+                    "Code": "*AW"
+                },
+                {
+                    "Value": "Voltage 220v",
+                    "Code": "*VL"
+                }
+            ]
+        },
+        "RoomTypes": {
+            "RoomCount": "30",
+            "RoomType": [
+                {
+                    "Value": "Single rooms",
+                    "Code": "SB"
+                },
+                {
+                    "Value": "Double rooms",
+                    "Code": "DB"
+                },
+                {
+                    "Value": "Twin rooms",
+                    "Code": "TB"
+                },
+                {
+                    "Value": "Triple rooms",
+                    "Code": "TR"
+                },
+                {
+                    "Value": "Suites",
+                    "Code": "S"
+                },
+                {
+                    "Value": "Non-smoking rooms",
+                    "Code": "NS"
+                }
+            ]
+        },
+        "StarRating": "4"
+    },
+    "Item": {
+        "Value": "TOURAL",
+        "Code": "TOU"
+    },
+    "LocationDetails": {
+        "Location": {
+            "Value": "Central",
+            "Code": "G1"
+        }
+    }
+}

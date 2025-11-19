@@ -1,0 +1,766 @@
+{
+    "Activities": {
+        "Activity": [
+            {
+                "Description": "",
+                "ExtraCharge": "true",
+                "Id": "SCUBDIV",
+                "Name": "Scuba Diving",
+                "Order": "0"
+            },
+            {
+                "Description": "",
+                "ExtraCharge": "false",
+                "Id": "SCUBA",
+                "Name": "Scuba lesson in the pool",
+                "Order": "0"
+            },
+            {
+                "Description": "",
+                "ExtraCharge": "true",
+                "Id": "SNORKEL",
+                "Name": "Snorkel",
+                "Order": "0"
+            },
+            {
+                "Description": "",
+                "ExtraCharge": "true",
+                "Id": "KAYAK",
+                "Name": "Kayak",
+                "Order": "0"
+            },
+            {
+                "Description": "",
+                "ExtraCharge": "false",
+                "Id": "VOLLLEYB",
+                "Name": "Volleyball",
+                "Order": "0"
+            }
+        ]
+    },
+    "AdditionalCharges": "",
+    "Address": {
+        "City": {
+            "Id": "MXCzhbahia",
+            "Name": "Cancun-Isla Mujeres Bay Hotel Zone"
+        },
+        "Country": {
+            "Id": "MX",
+            "Name": "Mexico"
+        },
+        "GeoLocation": {
+            "Distance": "0",
+            "DistanceUnit": "N",
+            "Latitude": "21.155799865722656",
+            "Longitude": "-86.799598693847656"
+        },
+        "Neighborhood": "Zona Hotelera",
+        "State": {
+            "Id": "QROO",
+            "Name": "Quintana Roo"
+        },
+        "Street": "Blvd. Kukulcan Km. 2.5",
+        "ZipCode": "77500"
+    },
+    "AdultOnly": "false",
+    "AirportReference": {
+        "DistanceTo": "0",
+        "MinutesTo": "35"
+    },
+    "AllInclusive": {
+        "ActivitiesDescription": "Diving lessons in the pool\u003cbr\u003e\r\nVolleyball on the beach\u003cbr\u003e\r\nNon-motorized water sports",
+        "BeverageDescription": "Domestic drinks",
+        "EntertainmentDescription": "Various fun activities and exciting games organized by the entertainment staff",
+        "Limitations": "",
+        "MealsDescription": "Buffets for breakfast, lunch and dinner",
+        "ServicesDescription": "",
+        "Taxes": "true"
+    },
+    "Bars": {
+        "Bar": [
+            {
+                "Description": "Drinks and cocktails",
+                "Id": "B",
+                "Name": "Lobby Bar",
+                "Schedule": "Open from 10:00 a.m  to 11:00 p.m."
+            },
+            {
+                "Description": "Drinks and cocktails",
+                "Id": "B",
+                "Image": "//images.e-tsw.com/_lib/vimages/Cancun/Hotels/Imperial_Las_Perlas/Gallery/Cancun-Hotel-Imperial-Las-Perlas-Pool-Bar.jpg",
+                "Name": "Las Gaviotas Pool Bar",
+                "Schedule": "Open from 10:00 a.m to 11:00 p.m."
+            }
+        ]
+    },
+    "Category": "3 Stars",
+    "CheckIn": "3:00 p.m.",
+    "CheckOut": "12:00 p.m.",
+    "Description": "The \u003cb\u003eImperial Las Perlas\u003c/b\u003e is a lovely hotel with an All Inclusive plan, featuring six separate three story buildings, each of which is set around a freshwater swimming pool in the \u003cb\u003eCancun\u003c/b\u003e hotel zone. \u003cbr\u003e\u003cbr\u003e\u003cb\u003eImperial Las Perlas\u003c/b\u003e is located on a white Caribbean beach in \u003cb\u003eCancun\u003c/b\u003e, boasting calm water that is ideal for swimming and water sports. Close to the hotel you'll find boat hire services, along with entertaining activities such as boogie boarding, windsurfing, and parasailing. The hotel also has a restaurant, a bar, a convenience store, parking, and bilingual staff for you convenience.",
+    "DestinationId": "2",
+    "DestinationPath": "Cancun",
+    "Facilities": {
+        "Comfort": [
+            {
+                "Description": "",
+                "ExtraCharge": "false",
+                "Id": "POOL",
+                "Image": "//images.bestday.com/_lib/vimages/Cancun/Hotels/Imperial_Las_Perlas/Gallery/Cancun-Hotel-Imperial-Las-Perlas-Piscina.jpg",
+                "Name": "Pool (s)",
+                "Order": "0"
+            },
+            {
+                "Description": "",
+                "ExtraCharge": "false",
+                "Id": "BEACH",
+                "Image": "//images.bestday.com/_lib/vimages/Cancun/Hotels/Imperial_Las_Perlas/Gallery/Cancun-Hotel-Imperial-Las-Perlas-Playa.jpg",
+                "Name": "Beach",
+                "Order": "0"
+            },
+            {
+                "Description": "",
+                "ExtraCharge": "false",
+                "Id": "PARKING",
+                "Name": "Parking",
+                "Order": "0"
+            },
+            {
+                "Description": "",
+                "ExtraCharge": "false",
+                "Id": "RESTAUR",
+                "Name": "Restaurant (s)",
+                "Order": "0"
+            },
+            {
+                "Description": "",
+                "ExtraCharge": "false",
+                "Id": "BAR",
+                "Name": "Bar (s)",
+                "Order": "0"
+            },
+            {
+                "Description": "",
+                "ExtraCharge": "true",
+                "Id": "GIFT",
+                "Name": "Convenience Store",
+                "Order": "0"
+            }
+        ]
+    },
+    "Galleries": {
+        "Image": [
+            {
+                "Description": "Main",
+                "Title": "Main",
+                "URL": "//images.e-tsw.com/_lib/vimages/Cancun/Hotels/Imperial_Las_Perlas/Fachada_t.jpg"
+            },
+            {
+                "Description": "Standard Room",
+                "GroupId": "CUAR",
+                "GroupName": "Guestrooms",
+                "Title": "Standard",
+                "URL": "//images.e-tsw.com/_lib/vimages/Cancun/Hotels/Imperial_Las_Perlas/Gallery/Cancun-Hotel-Imperial-Las-Perlas-Estandar.jpg"
+            },
+            {
+                "Description": "Standard Room",
+                "GroupId": "CUAR",
+                "GroupName": "Guestrooms",
+                "Title": "Standard",
+                "URL": "//images.e-tsw.com/_lib/vimages/Cancun/Hotels/Imperial_Las_Perlas/Gallery/Cancun-Hotel-Imperial-Las-Perlas-Estandar_2.jpg"
+            },
+            {
+                "Description": "Standard Room",
+                "GroupId": "CUAR",
+                "GroupName": "Guestrooms",
+                "Title": "Standard",
+                "URL": "//images.e-tsw.com/_lib/vimages/Cancun/Hotels/Imperial_Las_Perlas/Gallery/Cancun-Hotel-Imperial-Las-Perlas-Estandar_3.jpg"
+            },
+            {
+                "Description": "Standard Room",
+                "GroupId": "CUAR",
+                "GroupName": "Guestrooms",
+                "Title": "Standard",
+                "URL": "//images.e-tsw.com/_lib/vimages/Cancun/Hotels/Imperial_Las_Perlas/Gallery/Cancun-Hotel-Imperial-Las-Perlas-Estandar_4.jpg"
+            },
+            {
+                "Description": "Event Facilities",
+                "GroupId": "CONV",
+                "GroupName": "Events and Meetings",
+                "Title": "Event Facilities",
+                "URL": "//images.e-tsw.com/_lib/vimages/Cancun/Hotels/Imperial_Las_Perlas/Gallery/Cancun-Hotel-Imperial-Las-Perlas-Eventos.jpg"
+            },
+            {
+                "Description": "Event Facilities",
+                "GroupId": "CONV",
+                "GroupName": "Events and Meetings",
+                "Title": "Event Facilities",
+                "URL": "//images.e-tsw.com/_lib/vimages/Cancun/Hotels/Imperial_Las_Perlas/Gallery/Cancun-Hotel-Imperial-Las-Perlas-Eventos_2.jpg"
+            },
+            {
+                "Description": "Exterior",
+                "GroupId": "GENE",
+                "GroupName": "General",
+                "Title": "Exterior",
+                "URL": "//images.e-tsw.com/_lib/vimages/Cancun/Hotels/Imperial_Las_Perlas/Gallery/Cancun-Hotel-Imperial-Las-Perlas-Exterior.jpg"
+            },
+            {
+                "Description": "Exterior",
+                "GroupId": "GENE",
+                "GroupName": "General",
+                "Title": "Exterior",
+                "URL": "//images.e-tsw.com/_lib/vimages/Cancun/Hotels/Imperial_Las_Perlas/Gallery/Cancun-Hotel-Imperial-Las-Perlas-Exterior_2.jpg"
+            },
+            {
+                "Description": "Exterior",
+                "GroupId": "GENE",
+                "GroupName": "General",
+                "Title": "Exterior",
+                "URL": "//images.e-tsw.com/_lib/vimages/Cancun/Hotels/Imperial_Las_Perlas/Gallery/Cancun-Hotel-Imperial-Las-Perlas-Exterior_3.jpg"
+            },
+            {
+                "Description": "Exterior",
+                "GroupId": "GENE",
+                "GroupName": "General",
+                "Title": "Exterior",
+                "URL": "//images.e-tsw.com/_lib/vimages/Cancun/Hotels/Imperial_Las_Perlas/Gallery/Cancun-Hotel-Imperial-Las-Perlas-Exterior_4.jpg"
+            },
+            {
+                "Description": "Facilities",
+                "GroupId": "INST",
+                "GroupName": "Facilities",
+                "Title": "Facilities",
+                "URL": "//images.e-tsw.com/_lib/vimages/Cancun/Hotels/Imperial_Las_Perlas/Gallery/Cancun-Hotel-Imperial-Las-Perlas-Instalaciones.jpg"
+            },
+            {
+                "Description": "Las Gaviotas Restaurant",
+                "GroupId": "REST",
+                "GroupName": "Restaurants and Bars",
+                "Title": "Las Gaviotas",
+                "URL": "//images.e-tsw.com/_lib/vimages/Cancun/Hotels/Imperial_Las_Perlas/Gallery/Cancun-Hotel-Imperial-Las-Perlas-Los-Pelicanos.jpg"
+            },
+            {
+                "Description": "Las Gaviotas Restaurant",
+                "GroupId": "REST",
+                "GroupName": "Restaurants and Bars",
+                "Title": "Las Gaviotas",
+                "URL": "//images.e-tsw.com/_lib/vimages/Cancun/Hotels/Imperial_Las_Perlas/Gallery/Cancun-Hotel-Imperial-Las-Perlas-Los-Pelicanos_2.jpg"
+            },
+            {
+                "Description": "Las Gaviotas Restaurant",
+                "GroupId": "REST",
+                "GroupName": "Restaurants and Bars",
+                "Title": "Las Gaviotas",
+                "URL": "//images.e-tsw.com/_lib/vimages/Cancun/Hotels/Imperial_Las_Perlas/Gallery/Cancun-Hotel-Imperial-Las-Perlas-Los-Pelicanos_3.jpg"
+            },
+            {
+                "Description": "Las Gaviotas Restaurant",
+                "GroupId": "REST",
+                "GroupName": "Restaurants and Bars",
+                "Title": "Las Gaviotas",
+                "URL": "//images.e-tsw.com/_lib/vimages/Cancun/Hotels/Imperial_Las_Perlas/Gallery/Cancun-Hotel-Imperial-Las-Perlas-Los-Pelicanos_4.jpg"
+            },
+            {
+                "Description": "Las Gaviotas Restaurant",
+                "GroupId": "REST",
+                "GroupName": "Restaurants and Bars",
+                "Title": "Las Gaviotas",
+                "URL": "//images.e-tsw.com/_lib/vimages/Cancun/Hotels/Imperial_Las_Perlas/Gallery/Cancun-Hotel-Imperial-Las-Perlas-Los-Pelicanos_5.jpg"
+            },
+            {
+                "Description": "Las Gaviotas Restaurant",
+                "GroupId": "REST",
+                "GroupName": "Restaurants and Bars",
+                "Title": "Las Gaviotas",
+                "URL": "//images.e-tsw.com/_lib/vimages/Cancun/Hotels/Imperial_Las_Perlas/Gallery/Cancun-Hotel-Imperial-Las-Perlas-Los-Pelicanos_6.jpg"
+            },
+            {
+                "Description": "Las Gaviotas Restaurant",
+                "GroupId": "REST",
+                "GroupName": "Restaurants and Bars",
+                "Title": "Las Gaviotas",
+                "URL": "//images.e-tsw.com/_lib/vimages/Cancun/Hotels/Imperial_Las_Perlas/Gallery/Cancun-Hotel-Imperial-Las-Perlas-Los-Pelicanos_7.jpg"
+            },
+            {
+                "Description": "Las Gaviotas Restaurant",
+                "GroupId": "REST",
+                "GroupName": "Restaurants and Bars",
+                "Title": "Las Gaviotas",
+                "URL": "//images.e-tsw.com/_lib/vimages/Cancun/Hotels/Imperial_Las_Perlas/Gallery/Cancun-Hotel-Imperial-Las-Perlas-Los-Pelicanos_8.jpg"
+            },
+            {
+                "Description": "Massage",
+                "GroupId": "INST",
+                "GroupName": "Facilities",
+                "Title": "Massage",
+                "URL": "//images.e-tsw.com/_lib/vimages/Cancun/Hotels/Imperial_Las_Perlas/Gallery/Cancun-Hotel-Imperial-Las-Perlas-Masajes.jpg"
+            },
+            {
+                "Description": "Massage",
+                "GroupId": "INST",
+                "GroupName": "Facilities",
+                "Title": "Massage",
+                "URL": "//images.e-tsw.com/_lib/vimages/Cancun/Hotels/Imperial_Las_Perlas/Gallery/Cancun-Hotel-Imperial-Las-Perlas-Masajes_2.jpg"
+            },
+            {
+                "Description": "Massage",
+                "GroupId": "INST",
+                "GroupName": "Facilities",
+                "Title": "Massage",
+                "URL": "//images.e-tsw.com/_lib/vimages/Cancun/Hotels/Imperial_Las_Perlas/Gallery/Cancun-Hotel-Imperial-Las-Perlas-Masajes_3.jpg"
+            },
+            {
+                "Description": "Massage",
+                "GroupId": "INST",
+                "GroupName": "Facilities",
+                "Title": "Massage",
+                "URL": "//images.e-tsw.com/_lib/vimages/Cancun/Hotels/Imperial_Las_Perlas/Gallery/Cancun-Hotel-Imperial-Las-Perlas-Masajes_4.jpg"
+            },
+            {
+                "Description": "Massage",
+                "GroupId": "INST",
+                "GroupName": "Facilities",
+                "Title": "Massage",
+                "URL": "//images.e-tsw.com/_lib/vimages/Cancun/Hotels/Imperial_Las_Perlas/Gallery/Cancun-Hotel-Imperial-Las-Perlas-Masajes_5.jpg"
+            },
+            {
+                "Description": "Dock",
+                "GroupId": "INST",
+                "GroupName": "Facilities",
+                "Title": "Dock",
+                "URL": "//images.e-tsw.com/_lib/vimages/Cancun/Hotels/Imperial_Las_Perlas/Gallery/Cancun-Hotel-Imperial-Las-Perlas-Muelle.jpg"
+            },
+            {
+                "Description": "Pool",
+                "GroupId": "PLAY",
+                "GroupName": "Beach, Pool and Spa",
+                "Title": "Pool",
+                "URL": "//images.e-tsw.com/_lib/vimages/Cancun/Hotels/Imperial_Las_Perlas/Gallery/Cancun-Hotel-Imperial-Las-Perlas-Piscina.jpg"
+            },
+            {
+                "Description": "Pool",
+                "GroupId": "PLAY",
+                "GroupName": "Beach, Pool and Spa",
+                "Title": "Pool",
+                "URL": "//images.e-tsw.com/_lib/vimages/Cancun/Hotels/Imperial_Las_Perlas/Gallery/Cancun-Hotel-Imperial-Las-Perlas-Piscina_2.jpg"
+            },
+            {
+                "Description": "Pool",
+                "GroupId": "PLAY",
+                "GroupName": "Beach, Pool and Spa",
+                "Title": "Pool",
+                "URL": "//images.e-tsw.com/_lib/vimages/Cancun/Hotels/Imperial_Las_Perlas/Gallery/Cancun-Hotel-Imperial-Las-Perlas-Piscina_3.jpg"
+            },
+            {
+                "Description": "Pool",
+                "GroupId": "PLAY",
+                "GroupName": "Beach, Pool and Spa",
+                "Title": "Pool",
+                "URL": "//images.e-tsw.com/_lib/vimages/Cancun/Hotels/Imperial_Las_Perlas/Gallery/Cancun-Hotel-Imperial-Las-Perlas-Piscina_4.jpg"
+            },
+            {
+                "Description": "Pool",
+                "GroupId": "PLAY",
+                "GroupName": "Beach, Pool and Spa",
+                "Title": "Pool",
+                "URL": "//images.e-tsw.com/_lib/vimages/Cancun/Hotels/Imperial_Las_Perlas/Gallery/Cancun-Hotel-Imperial-Las-Perlas-Piscina_5.jpg"
+            },
+            {
+                "Description": "Pool",
+                "GroupId": "PLAY",
+                "GroupName": "Beach, Pool and Spa",
+                "Title": "Pool",
+                "URL": "//images.e-tsw.com/_lib/vimages/Cancun/Hotels/Imperial_Las_Perlas/Gallery/Cancun-Hotel-Imperial-Las-Perlas-Piscina_6.jpg"
+            },
+            {
+                "Description": "Pool",
+                "GroupId": "PLAY",
+                "GroupName": "Beach, Pool and Spa",
+                "Title": "Pool",
+                "URL": "//images.e-tsw.com/_lib/vimages/Cancun/Hotels/Imperial_Las_Perlas/Gallery/Cancun-Hotel-Imperial-Las-Perlas-Piscina_7.jpg"
+            },
+            {
+                "Description": "Pool",
+                "GroupId": "PLAY",
+                "GroupName": "Beach, Pool and Spa",
+                "Title": "Pool",
+                "URL": "//images.e-tsw.com/_lib/vimages/Cancun/Hotels/Imperial_Las_Perlas/Gallery/Cancun-Hotel-Imperial-Las-Perlas-Piscina_8.jpg"
+            },
+            {
+                "Description": "Beach",
+                "GroupId": "PLAY",
+                "GroupName": "Beach, Pool and Spa",
+                "Title": "Beach",
+                "URL": "//images.e-tsw.com/_lib/vimages/Cancun/Hotels/Imperial_Las_Perlas/Gallery/Cancun-Hotel-Imperial-Las-Perlas-Playa.jpg"
+            },
+            {
+                "Description": "Beach",
+                "GroupId": "PLAY",
+                "GroupName": "Beach, Pool and Spa",
+                "Title": "Beach",
+                "URL": "//images.e-tsw.com/_lib/vimages/Cancun/Hotels/Imperial_Las_Perlas/Gallery/Cancun-Hotel-Imperial-Las-Perlas-Playa_10.jpg"
+            },
+            {
+                "Description": "Beach",
+                "GroupId": "PLAY",
+                "GroupName": "Beach, Pool and Spa",
+                "Title": "Beach",
+                "URL": "//images.e-tsw.com/_lib/vimages/Cancun/Hotels/Imperial_Las_Perlas/Gallery/Cancun-Hotel-Imperial-Las-Perlas-Playa_11.jpg"
+            },
+            {
+                "Description": "Beach",
+                "GroupId": "PLAY",
+                "GroupName": "Beach, Pool and Spa",
+                "Title": "Beach",
+                "URL": "//images.e-tsw.com/_lib/vimages/Cancun/Hotels/Imperial_Las_Perlas/Gallery/Cancun-Hotel-Imperial-Las-Perlas-Playa_12.jpg"
+            },
+            {
+                "Description": "Beach",
+                "GroupId": "PLAY",
+                "GroupName": "Beach, Pool and Spa",
+                "Title": "Beach",
+                "URL": "//images.e-tsw.com/_lib/vimages/Cancun/Hotels/Imperial_Las_Perlas/Gallery/Cancun-Hotel-Imperial-Las-Perlas-Playa_2.jpg"
+            },
+            {
+                "Description": "Beach",
+                "GroupId": "PLAY",
+                "GroupName": "Beach, Pool and Spa",
+                "Title": "Beach",
+                "URL": "//images.e-tsw.com/_lib/vimages/Cancun/Hotels/Imperial_Las_Perlas/Gallery/Cancun-Hotel-Imperial-Las-Perlas-Playa_3.jpg"
+            },
+            {
+                "Description": "Beach",
+                "GroupId": "PLAY",
+                "GroupName": "Beach, Pool and Spa",
+                "Title": "Beach",
+                "URL": "//images.e-tsw.com/_lib/vimages/Cancun/Hotels/Imperial_Las_Perlas/Gallery/Cancun-Hotel-Imperial-Las-Perlas-Playa_4.jpg"
+            },
+            {
+                "Description": "Beach",
+                "GroupId": "PLAY",
+                "GroupName": "Beach, Pool and Spa",
+                "Title": "Beach",
+                "URL": "//images.e-tsw.com/_lib/vimages/Cancun/Hotels/Imperial_Las_Perlas/Gallery/Cancun-Hotel-Imperial-Las-Perlas-Playa_5.jpg"
+            },
+            {
+                "Description": "Beach",
+                "GroupId": "PLAY",
+                "GroupName": "Beach, Pool and Spa",
+                "Title": "Beach",
+                "URL": "//images.e-tsw.com/_lib/vimages/Cancun/Hotels/Imperial_Las_Perlas/Gallery/Cancun-Hotel-Imperial-Las-Perlas-Playa_6.jpg"
+            },
+            {
+                "Description": "Beach",
+                "GroupId": "PLAY",
+                "GroupName": "Beach, Pool and Spa",
+                "Title": "Beach",
+                "URL": "//images.e-tsw.com/_lib/vimages/Cancun/Hotels/Imperial_Las_Perlas/Gallery/Cancun-Hotel-Imperial-Las-Perlas-Playa_7.jpg"
+            },
+            {
+                "Description": "Beach",
+                "GroupId": "PLAY",
+                "GroupName": "Beach, Pool and Spa",
+                "Title": "Beach",
+                "URL": "//images.e-tsw.com/_lib/vimages/Cancun/Hotels/Imperial_Las_Perlas/Gallery/Cancun-Hotel-Imperial-Las-Perlas-Playa_8.jpg"
+            },
+            {
+                "Description": "Beach",
+                "GroupId": "PLAY",
+                "GroupName": "Beach, Pool and Spa",
+                "Title": "Beach",
+                "URL": "//images.e-tsw.com/_lib/vimages/Cancun/Hotels/Imperial_Las_Perlas/Gallery/Cancun-Hotel-Imperial-Las-Perlas-Playa_9.jpg"
+            },
+            {
+                "Description": "Las Gaviotas Pool Bar",
+                "GroupId": "REST",
+                "GroupName": "Restaurants and Bars",
+                "Title": "Las Gaviotas Pool Bar",
+                "URL": "//images.e-tsw.com/_lib/vimages/Cancun/Hotels/Imperial_Las_Perlas/Gallery/Cancun-Hotel-Imperial-Las-Perlas-Pool-Bar.jpg"
+            },
+            {
+                "Description": "Las Gaviotas Pool Bar",
+                "GroupId": "REST",
+                "GroupName": "Restaurants and Bars",
+                "Title": "Las Gaviotas Pool Bar",
+                "URL": "//images.e-tsw.com/_lib/vimages/Cancun/Hotels/Imperial_Las_Perlas/Gallery/Cancun-Hotel-Imperial-Las-Perlas-Pool-Bar_2.jpg"
+            },
+            {
+                "Description": "Front Desk",
+                "GroupId": "INST",
+                "GroupName": "Facilities",
+                "Title": "Front Desk",
+                "URL": "//images.e-tsw.com/_lib/vimages/Cancun/Hotels/Imperial_Las_Perlas/Gallery/Cancun-Hotel-Imperial-Las-Perlas-Recepcion.jpg"
+            },
+            {
+                "Description": "Standard Super Saver Room",
+                "GroupId": "CUAR",
+                "GroupName": "Guestrooms",
+                "Title": "Standard Super Saver",
+                "URL": "//images.e-tsw.com/_lib/vimages/Cancun/Hotels/Imperial_Las_Perlas/Gallery/Cancun-Hotel-Imperial-Las-Perlas-Super-Saver.jpg"
+            },
+            {
+                "Description": "Standard Super Saver Room",
+                "GroupId": "CUAR",
+                "GroupName": "Guestrooms",
+                "Title": "Standard Super Saver",
+                "URL": "//images.e-tsw.com/_lib/vimages/Cancun/Hotels/Imperial_Las_Perlas/Gallery/Cancun-Hotel-Imperial-Las-Perlas-Super-Saver_2.jpg"
+            },
+            {
+                "Description": "Standard Super Saver Room",
+                "GroupId": "CUAR",
+                "GroupName": "Guestrooms",
+                "Title": "Standard Super Saver",
+                "URL": "//images.e-tsw.com/_lib/vimages/Cancun/Hotels/Imperial_Las_Perlas/Gallery/Cancun-Hotel-Imperial-Las-Perlas-Super-Saver_3.jpg"
+            },
+            {
+                "Description": "Standard Super Saver Room",
+                "GroupId": "CUAR",
+                "GroupName": "Guestrooms",
+                "Title": "Standard Super Saver",
+                "URL": "//images.e-tsw.com/_lib/vimages/Cancun/Hotels/Imperial_Las_Perlas/Gallery/Cancun-Hotel-Imperial-Las-Perlas-Super-Saver_4.jpg"
+            },
+            {
+                "Description": "Street View",
+                "GroupId": "INST",
+                "GroupName": "Facilities",
+                "Title": "Street View",
+                "URL": "//images.e-tsw.com/_lib/vimages/Cancun/Hotels/Imperial_Las_Perlas/Gallery/Cancun-Hotel-Imperial-Las-Perlas-Vista-a-la-Calle.jpg"
+            }
+        ]
+    },
+    "HotelPath": "Imperial_Las_Perlas",
+    "Id": "10",
+    "Image": "//images.e-tsw.com/_lib/vimages/Cancun/Hotels/Imperial_Las_Perlas/Fachada_t.jpg",
+    "Location": {
+        "Description": "*\u003cb\u003eImperial Las Perlas\u003c/b\u003e is located 5 minutes from downtown \u003cb\u003eCancun\u003c/b\u003e \u003cbr\u003e*On Kilometer 2.5 of the hotel zone \u003cbr\u003e*By the ocean \u003cbr\u003e*6 miles from La Isla Shopping Village \u003cbr\u003e*10 minutes from the bus terminal \u003cbr\u003e*Offers easy access to numerous shopping malls \u003cbr\u003e*10 minutes from the convention center\u003cbr\u003e*6 miles from Kukulkan Plaza",
+        "Id": "PLAY",
+        "Name": "Beach"
+    },
+    "Name": "Imperial Las Perlas",
+    "PointsOfInterest": {
+        "PointOfInterest": [
+            {
+                "Address": {
+                    "City": {
+                        "Name": "Cancun-ZH Bahía Isla Mujeres"
+                    },
+                    "GeoLocation": {
+                        "Distance": "0",
+                        "DistanceUnit": "N",
+                        "Latitude": "21.132933",
+                        "Longitude": "-86.760739"
+                    }
+                },
+                "Id": "9849",
+                "Name": "Cancun Golf Club at Pok Ta Pok, Cancun, Quintana Roo, Mexico",
+                "Type": {
+                    "Name": "Golf"
+                }
+            },
+            {
+                "Address": {
+                    "City": {
+                        "Name": "Cancun-ZH Bahía Isla Mujeres"
+                    },
+                    "GeoLocation": {
+                        "Distance": "0",
+                        "DistanceUnit": "N",
+                        "Latitude": "21.144509",
+                        "Longitude": "-86.789454"
+                    }
+                },
+                "Id": "13419",
+                "Name": "Museo de Arte Popular Mexicano, Cancun, Quintana Roo, Mexico",
+                "Type": {
+                    "Name": "Museums"
+                }
+            },
+            {
+                "Address": {
+                    "City": {
+                        "Name": "Cancun-ZH Bahía Isla Mujeres"
+                    },
+                    "GeoLocation": {
+                        "Distance": "0",
+                        "DistanceUnit": "N",
+                        "Latitude": "21.137059999999998",
+                        "Longitude": "-86.74686"
+                    }
+                },
+                "Id": "1871",
+                "Name": "Playa Caracol, Cancun, Quintana Roo, Mexico",
+                "Type": {
+                    "Name": "Beaches"
+                }
+            },
+            {
+                "Address": {
+                    "City": {
+                        "Name": "Cancun-ZH Bahía Isla Mujeres"
+                    },
+                    "GeoLocation": {
+                        "Distance": "0",
+                        "DistanceUnit": "N",
+                        "Latitude": "21.15651",
+                        "Longitude": "-86.79926"
+                    }
+                },
+                "Id": "13408",
+                "Name": "Playa Las Perlas, Cancun, Quintana Roo, Mexico",
+                "Type": {
+                    "Name": "Beaches"
+                }
+            },
+            {
+                "Address": {
+                    "City": {
+                        "Name": "Cancun-ZH Bahía Isla Mujeres"
+                    },
+                    "GeoLocation": {
+                        "Distance": "0",
+                        "DistanceUnit": "N",
+                        "Latitude": "21.148132",
+                        "Longitude": "-86.790731"
+                    }
+                },
+                "Id": "13407",
+                "Name": "Playa Linda, Cancun, Quintana Roo, Mexico",
+                "Type": {
+                    "Name": "Beaches"
+                }
+            },
+            {
+                "Address": {
+                    "City": {
+                        "Name": "Cancun-ZH Bahía Isla Mujeres"
+                    },
+                    "GeoLocation": {
+                        "Distance": "0",
+                        "DistanceUnit": "N",
+                        "Latitude": "21.139737",
+                        "Longitude": "-86.769195000000011"
+                    }
+                },
+                "Id": "13410",
+                "Name": "Playa Tortuga, Cancun, Quintana Roo, Mexico",
+                "Type": {
+                    "Name": "Beaches"
+                }
+            },
+            {
+                "Address": {
+                    "City": {
+                        "Name": "Cancun-ZH Bahía Isla Mujeres"
+                    },
+                    "GeoLocation": {
+                        "Distance": "0",
+                        "DistanceUnit": "N",
+                        "Latitude": "21.137176",
+                        "Longitude": "-86.750378"
+                    }
+                },
+                "Id": "13416",
+                "Name": "Plaza Caracol, Cancun, Quintana Roo, Mexico",
+                "Type": {
+                    "Name": "Shopping"
+                }
+            },
+            {
+                "Address": {
+                    "City": {
+                        "Name": "Cancun-ZH Bahía Isla Mujeres"
+                    },
+                    "GeoLocation": {
+                        "Distance": "0",
+                        "DistanceUnit": "N",
+                        "Latitude": "21.14355",
+                        "Longitude": "-86.788350000000008"
+                    }
+                },
+                "Id": "1880",
+                "Name": "Torre Escenica, Cancun, Quintana Roo, Mexico",
+                "Type": {
+                    "Name": "Monuments"
+                }
+            }
+        ]
+    },
+    "Restaurants": {
+        "Restaurant": {
+            "Description": "View of Isla Mujeres \u003cbr\u003eMexican and international cuisine",
+            "Id": "R",
+            "Image": "//images.e-tsw.com/_lib/vimages/Cancun/Hotels/Imperial_Las_Perlas/Gallery/Cancun-Hotel-Imperial-Las-Perlas-Los-Pelicanos.jpg",
+            "Name": "Las Gaviotas Restaurant",
+            "Schedule": "Breakfast from 7:00 a.m. to 10:30 a.m. \u003cbr\u003eLunch from 12:30 p.m. to 3:00 p.m. \u003cbr\u003eDinner from 7:00 p.m. to 10:00 p.m."
+        }
+    },
+    "Reviews": {
+        "Review": {
+            "Count": "695",
+            "Rating": "3",
+            "Source": "TripAdvisor"
+        }
+    },
+    "Services": {
+        "Service": [
+            {
+                "Description": "",
+                "ExtraCharge": "false",
+                "Id": "TRAVELAG",
+                "Name": "Travel Agency",
+                "Order": "5"
+            },
+            {
+                "Description": "",
+                "ExtraCharge": "false",
+                "Id": "CONCIER",
+                "Name": "Concierge",
+                "Order": "14"
+            },
+            {
+                "Description": "",
+                "ExtraCharge": "true",
+                "Id": "SAFEDEP",
+                "Name": "Safe Deposit Box",
+                "Order": "17"
+            },
+            {
+                "Description": "",
+                "ExtraCharge": "false",
+                "Id": "CASACAMB",
+                "Name": "Money Exchange",
+                "Order": "25"
+            },
+            {
+                "Description": "",
+                "ExtraCharge": "true",
+                "Id": "INTERNET",
+                "Name": "Internet",
+                "Order": "29"
+            },
+            {
+                "Description": "",
+                "ExtraCharge": "true",
+                "Id": "LAUNDRY",
+                "Name": "Laundry",
+                "Order": "30"
+            }
+        ]
+    },
+    "ShortDescription": "A beachfront All Inclusive hotel close to downtown.",
+    "Themes": {
+        "Theme": [
+            {
+                "Id": "CLAI",
+                "Name": "All-Inclusive",
+                "Path": ""
+            },
+            {
+                "Id": "CLBE",
+                "Name": "Beach",
+                "Path": ""
+            }
+        ]
+    },
+    "ThumbnailUrl": "//images.e-tsw.com/_lib/vimages/Cancun/Hotels/Imperial_Las_Perlas/Fachada_t.jpg",
+    "TotalRooms": "120"
+}

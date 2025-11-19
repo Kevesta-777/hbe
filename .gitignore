@@ -1,0 +1,6 @@
+config.json
+.env
+target.csv
+derbyhotelcodes.csv
+temp
+.vscode/launch.json

@@ -1,0 +1,42 @@
+[
+    {
+        "URL": "http://pix4.agoda.net/hotelimages/100/100001/100001_110922002300409.jpg?s=312x",
+        "caption": "Exterior",
+        "caption_translated": "Exterior",
+        "hotel_id": "100001",
+        "picture_caption_title": "",
+        "picture_id": "4330522"
+    },
+    {
+        "URL": "http://pix4.agoda.net/hotelimages/100/100001/100001_13011023470010108368.jpg?s=312x",
+        "caption": "Guest Room",
+        "caption_translated": "Guest Room",
+        "hotel_id": "100001",
+        "picture_caption_title": "",
+        "picture_id": "10108368"
+    },
+    {
+        "URL": "http://pix3.agoda.net/hotelimages/100/100001/100001_110719232219.jpg?s=312x",
+        "caption": "Restaurant",
+        "caption_translated": "Restaurant",
+        "hotel_id": "100001",
+        "picture_caption_title": "Breakfast Room",
+        "picture_id": "4156007"
+    },
+    {
+        "URL": "http://pix4.agoda.net/hotelimages/100/100001/100001_110920170714120.jpg?s=312x",
+        "caption": "Exterior",
+        "caption_translated": "Exterior",
+        "hotel_id": "100001",
+        "picture_caption_title": "",
+        "picture_id": "4324472"
+    },
+    {
+        "URL": "http://pix4.agoda.net/hotelimages/100/100001/100001_110920170714542.jpg?s=312x",
+        "caption": "Restaurant",
+        "caption_translated": "Restaurant",
+        "hotel_id": "100001",
+        "picture_caption_title": "",
+        "picture_id": "4324473"
+    }
+]

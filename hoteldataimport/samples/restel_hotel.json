@@ -1,0 +1,92 @@
+{
+    "Country": "ES",
+    "HotelCode": "000165",
+    "HotelCode2": "789196",
+    "Affiliation": "HA",
+    "Name": "ABAT CISNEROS",
+    "HotelAddress": "PZA DE MONTSERRAT S/N",
+    "ProvinceCode": "ESBCN",
+    "HotelProvince": "BARCELONA                     ",
+    "TownCode": "70014",
+    "HotelTown": "MONTSERRAT",
+    "ZipCode": "08199",
+    "DuplicateCode": "92418",
+    "Mail": "reserves@larsa-montserrat.com",
+    "Web": "www.montserratvisita.com",
+    "Phone": "+34 938777701",
+    "Images": [
+        "http://www.hotelresb2b.com/images/hoteles/789196_image30070757_0.jpg",
+        "http://www.hotelresb2b.com/images/hoteles/789196_image30070754_0.jpg",
+        "http://www.hotelresb2b.com/images/hoteles/789196_image30070758_0.jpg",
+        "http://www.hotelresb2b.com/images/hoteles/789196_image30070753_0.jpg",
+        "http://www.hotelresb2b.com/images/hoteles/789196_image30070756_0.jpg",
+        "http://www.hotelresb2b.com/images/hoteles/789196_image30070755_0.jpg",
+        "http://www.hotelresb2b.com/images/hoteles/789196_image30070763_0.jpg"
+    ],
+    "Map": "",
+    "Description": "Situado al lado del monasterio, es un edificio histórico construido en el mismo espacio dedicado al acogimiento de los peregrinos desde la época medieval. \nDispone de 82 habitaciones con baño o ducha, televisión por satélite, teléfono, parqué y calefacción, con una capacidad total para a 153 personas.",
+    "NumOfRooms": "82",
+    "EstablishType": "1",
+    "Category": "3",
+    "Category2": "PE",
+    "LogoImage": "",
+    "CheckIn": "12:00 PM",
+    "CheckOut": "12:00 PM",
+    "MinChildrenAge": "3",
+    "MaxChildrenAge": "12",
+    "Currency": "EU ",
+    "Brand": "HA#",
+    "Services": [
+        {
+            "Code": "62",
+            "Desc": "Wi-Fi"
+        },
+        {
+            "Code": "1",
+            "Desc": "Minusválidos"
+        },
+        {
+            "Code": "3",
+            "Desc": "Calefacción"
+        },
+        {
+            "Code": "4",
+            "Desc": "Capilla"
+        },
+        {
+            "Code": "26",
+            "Desc": "Ascensor"
+        },
+        {
+            "Code": "29",
+            "Desc": "Aparcamiento autocar"
+        },
+        {
+            "Code": "31",
+            "Desc": "Aparcamiento no gratuito"
+        },
+        {
+            "Code": "33",
+            "Desc": "Bar/Snack/Café"
+        },
+        {
+            "Code": "35",
+            "Desc": "Restaurante"
+        },
+        {
+            "Code": "60",
+            "Desc": "Desayuno Buffet"
+        },
+        {
+            "Code": "61",
+            "Desc": "Acceso Minusvalidos"
+        },
+        {
+            "Code": "64",
+            "Desc": "Free Wi-Fi"
+        }
+    ],
+    "Longitude": "1.836073",
+    "Latitude": "41.593097",
+    "CityTax": "A partir de la fecha de: 31/10/2012 City Tax pago directo en el hotel 0,50 Eur. por persona y noche (unicamente a mayores de 16 años) en el momento del check in con un cobro máximo de 7 noches por persona."
+}

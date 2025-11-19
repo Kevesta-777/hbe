@@ -1,0 +1,57 @@
+{\"id\":\"10129805\",\"lineiitemid\":\"145\",\"rateplan\":\"B2B\",\"ratetype\":\"B2B\",\"model\":\"Merchant\",\"ratecategoryid\":\"672844\",\"blockid\":\"2db43f53-19f4-a82f-99f5-6c0ed63086cf\",\"searchid\":\"622071161849211066\",\"currency\":\"AUD\",\"rate\":{\"exclusive\":2018.84,\"tax\":221.36,\"fees\":0,\"inclusive\":2240.2},\"surcharges\":[]}
+
+
+
+
+https://api.eancdn.com/ean-services/rs/hotel/v3/list?cid=499671&apiKey=f7mbnqt7rls58&minorRev=30&customerSessionId=07ED29E3-10C5-431F-A3AF-BC74A59068FA&customerIpAddress=203.206.220.167&customerUserAgent=Mozilla%2F5.0+%28Macintosh%3B+Intel+Mac+OS+X+10_12_3%29+AppleWebKit%2F537.36+%28KHTML%2C+like+Gecko%29+Chrome%2F56.0.2924.87+Safari%2F537.36&currencyCode=AUD&apiExperience=PARTNER_AFFILIATE&sig=113312892e7fc58448e86ef1e7939319&arrivalDate=05%2F09%2F2017&departureDate=05%2F11%2F2017&numberOfResults=200&includeDetails=true&includeHotelFeeBreakdown=false&hotelIdList=140205&room1=2
+
+
+
+
+https://api.eancdn.com/ean-services/rs/hotel/v3/list?cid=499671&apiKey=35iqe1tgnkvc93g4753d3vfogl&minorRev=30&customerSessionId=07ED29E3-10C5-431F-A3AF-BC74A59068FA&customerIpAddress=203.206.220.167&customerUserAgent=Mozilla%2F5.0+%28Macintosh%3B+Intel+Mac+OS+X+10_12_3%29+AppleWebKit%2F537.36+%28KHTML%2C+like+Gecko%29+Chrome%2F56.0.2924.87+Safari%2F537.36&currencyCode=AUD&apiExperience=PARTNER_AFFILIATE&sig=113312892e7fc58448e86ef1e7939319&arrivalDate=05%2F09%2F2017&departureDate=05%2F11%2F2017&numberOfResults=200&includeDetails=true&includeHotelFeeBreakdown=false&hotelIdList=140205&room1=2
+
+
+https://api.eancdn.com/ean-services/rs/hotel/v3/list?cid=500941&apiKey=oa0qk9m6hjk415g916elb5k8g&minorRev=30&customerSessionId=A32ACB75-E1AE-4918-BC3E-D09162BFB3CE&customerIpAddress=203.206.220.167&customerUserAgent=Mozilla%2F5.0+%28Macintosh%3B+Intel+Mac+OS+X+10_12_3%29+AppleWebKit%2F537.36+%28KHTML%2C+like+Gecko%29+Chrome%2F57.0.2987.133+Safari%2F537.36&currencyCode=AUD&apiExperience=PARTNER_AFFILIATE&sig=547cb0a4496a302ec07886ed578fe8ea&arrivalDate=05%2F03%2F2017&departureDate=05%2F05%2F2017&numberOfResults=200&includeDetails=true&includeHotelFeeBreakdown=false&hotelIdList=370130%2C229528%2C274141%2C273466%2C122074%2C440402%2C140878%2C140893%2C358935%2C251284%2C135096%2C170510%2C385544%2C111484%2C384957%2C469458%2C270602%2C128770%2C243251%2C310636%2C117363%2C125636%2C217106%2C123678%2C225633%2C322838%2C179766%2C130161%2C235899%2C129023%2C231115%2C223558%2C140901%2C231553%2C144360%2C350857%2C203621%2C231257%2C206674%2C150406%2C269032%2C131561%2C267335%2C339551%2C197983%2C376174%2C218485%2C212041%2C124520%2C200512%2C130744%2C152238%2C341997%2C297426%2C192073%2C215798%2C196388%2C438068%2C388700%2C125480%2C403899%2C121375%2C339969%2C169343%2C375716%2C425346%2C120829%2C144414%2C202360%2C219432%2C333610%2C335850%2C263437%2C172820%2C125910%2C189272%2C244926%2C126895%2C256012%2C138167%2C203420%2C308872%2C435095%2C128591%2C410799%2C365654%2C420542%2C421762%2C106443%2C120256%2C128083%2C264712%2C136344%2C358950%2C362397%2C246640%2C120257%2C105314%2C275835%2C163809%2C122267%2C265087%2C240713%2C120922%2C357240%2C170490%2C125871%2C114697%2C115172%2C258374%2C196447%2C107364%2C274232%2C205267%2C360006%2C196022%2C432171%2C252992%2C325471%2C189672%2C310147%2C195158%2C169333%2C266457%2C224415%2C125206%2C149429%2C113922%2C118630%2C258330%2C152696%2C277344%2C240327%2C183263%2C213134%2C241871%2C265276%2C206816%2C417441%2C174141%2C219368%2C428137%2C221403%2C311820%2C148864%2C140911%2C256047%2C200004%2C256774%2C350825%2C252608%2C198683%2C269318%2C141417%2C217136%2C218905%2C217343%2C126855%2C356439%2C225936%2C131734%2C203455%2C241192%2C222985%2C257831%2C257190%2C323397%2C417755%2C324875%2C202295%2C152230%2C409358%2C251615%2C371468%2C364363%2C245493%2C351559%2C326792%2C323984%2C211803%2C420944%2C418634%2C404600%2C364362%2C393691%2C370651%2C196366%2C325235%2C462419%2C352611%2C417043%2C265134%2C309378%2C117020%2C310373%2C276847%2C183435%2C123947%2C106256%2C199830&room1=2
+
+
+EAN_API_KEY=35iqe1tgnkvc93g4753d3vfogl
+EAN_CID=499671
+EAN_DEBUG=true
+EAN_SECRET=f7mbnqt7rls58
+
+4952ed55a33487a1fed1ccbd9b748e8
+c37c8b9d160380aca42034141f794683
+2cda7d065c80f4821708d6a1576501cd
+94ba4fd75d1699d38287bcac6363e2af
+4781f5e870e4e7cf11b60520afdbbe23
+
+-- Live 
+-- list of hotels
+
+https://api.eancdn.com/ean-services/rs/hotel/v3/list?cid=499784&apiKey=1eqnfkn86cojf67muq6q7mgi4j&minorRev=30&customerSessionId=A3678DAF-5772-499A-B529-3C2061C898C4&customerIpAddress=172.17.0.7&customerUserAgent=Mozilla%2F5.0+%28Macintosh%3B+Intel+Mac+OS+X+10_12_3%29+AppleWebKit%2F537.36+%28KHTML%2C+like+Gecko%29+Chrome%2F57.0.2987.133+Safari%2F537.36&currencyCode=AUD&apiExperience=PARTNER_AFFILIATE&sig=cf133118e90c1df28cb08c8d24c9fe8a&arrivalDate=09%2F16%2F2017&departureDate=09%2F21%2F2017&numberOfResults=200&includeDetails=true&includeHotelFeeBreakdown=false&hotelIdList=106930&room1=2&rateType=MerchantPackage
+
+-- hotel info
+
+https://api.eancdn.com/ean-services/rs/hotel/v3/info?cid=499784&apiKey=1eqnfkn86cojf67muq6q7mgi4j&minorRev=30&customerSessionId=A3678DAF-5772-499A-B529-3C2061C908C4&customerIpAddress=172.17.0.7&customerUserAgent=Mozilla%2F5.0+%28Macintosh%3B+Intel+Mac+OS+X+10_12_3%29+AppleWebKit%2F537.36+%28KHTML%2C+like+Gecko%29+Chrome%2F57.0.2987.133+Safari%2F537.36&currencyCode=AUD&apiExperience=PARTNER_AFFILIATE&sig=b09805cc4a9b389968faf1fe41d80474&arrivalDate=09%2F16%2F2017&departureDate=09%2F21%2F2017&numberOfResults=200&includeDetails=true&includeHotelFeeBreakdown=false&hotelId=106930&room1=2&rateType=MerchantPackage&options=DEFAULT
+
+-- availability
+
+https://api.eancdn.com/ean-services/rs/hotel/v3/avail?cid=499784&apiKey=1eqnfkn86cojf67muq6q7mgi4j&minorRev=30&customerSessionId=150D4FB8-01F2-4FDB-BE42-2164AE8B239D&customerIpAddress=172.17.0.7&customerUserAgent=Mozilla%2F5.0+%28Macintosh%3B+Intel+Mac+OS+X+10_12_3%29+AppleWebKit%2F537.36+%28KHTML%2C+like+Gecko%29+Chrome%2F57.0.2987.133+Safari%2F537.36&currencyCode=AUD&apiExperience=PARTNER_AFFILIATE&sig=cfdd1a18580b120c724343a5dd1631e1&arrivalDate=09%2F16%2F2017&departureDate=09%2F21%2F2017&hotelId=106930&includeDetails=true&includeRoomImages=false&includeHotelFeeBreakdown=false&room1=2&rateType=MerchantPackage
+
+
+-- Staging
+-- availability
+
+https://api.eancdn.com/ean-services/rs/hotel/v3/avail?cid=502162&apiKey=2fbrbkht567onu4otm26s8t0uu&minorRev=30&customerSessionId=150D4FB8-01F2-4FDB-BE42-2164AE8B249D&customerIpAddress=172.17.0.7&customerUserAgent=Mozilla%2F5.0+%28Macintosh%3B+Intel+Mac+OS+X+10_12_3%29+AppleWebKit%2F537.36+%28KHTML%2C+like+Gecko%29+Chrome%2F57.0.2987.133+Safari%2F537.36&currencyCode=AUD&apiExperience=PARTNER_AFFILIATE&sig=daef32319b9aa2583bdecdb11961a680&arrivalDate=09%2F16%2F2017&departureDate=09%2F21%2F2017&hotelId=106930&includeDetails=true&includeRoomImages=false&includeHotelFeeBreakdown=false&room1=2&rateType=MerchantPackage
+
+
+
+rateType=MerchantPackage
+
+
+
+https://api.eancdn.com/ean-services/rs/hotel/v3/list?cid=500941&apiKey=oa0qk9m6hjk415g916elb5k8g&minorRev=30&customerSessionId=A32ACB75-E1AE-4918-BC3E-D09162BFB3CE&customerIpAddress=203.206.220.167&customerUserAgent=Mozilla%2F5.0+%28Macintosh%3B+Intel+Mac+OS+X+10_12_3%29+AppleWebKit%2F537.36+%28KHTML%2C+like+Gecko%29+Chrome%2F57.0.2987.133+Safari%2F537.36&currencyCode=AUD&apiExperience=PARTNER_AFFILIATE&sig=547cb0a4496a302ec07886ed578fe8ea&arrivalDate=05%2F03%2F2017&departureDate=05%2F05%2F2017&numberOfResults=200&includeDetails=true&includeHotelFeeBreakdown=false&hotelIdList=370130&room1=2
+
+
+
+https://api.eancdn.com/ean-services/rs/hotel/v3/list?cid=500941&apiKey=oa0qk9m6hjk415g916elb5k8g&minorRev=30&customerSessionId=A32ACB75-E1AE-4918-BC3E-D09161BFB3CE&customerIpAddress=203.206.220.167&customerUserAgent=Mozilla%2F5.0+%28Macintosh%3B+Intel+Mac+OS+X+10_12_3%29+AppleWebKit%2F537.36+%28KHTML%2C+like+Gecko%29+Chrome%2F57.0.2987.133+Safari%2F537.36&currencyCode=AUD&apiExperience=PARTNER_AFFILIATE&sig=5049669b5260af58dde9d456316d72d7&arrivalDate=05%2F03%2F2017&departureDate=05%2F05%2F2017&numberOfResults=200&includeDetails=true&includeHotelFeeBreakdown=false&hotelIdList=569487&room1=2
