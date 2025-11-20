@@ -57,7 +57,7 @@ func (m *EmailClient) SendEmail(from *EmailAddress, to *EmailAddress, body *Emai
 		a.SetContentID(attachment.ContentId)
 		message.AddAttachment(a)
 	}
-	// m.ApiKey = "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"
+	// m.ApiKey = ""
 	client := sendgrid.NewSendClient(m.ApiKey)
 	response, err := client.Send(message)
 
