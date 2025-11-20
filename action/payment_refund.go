@@ -14,9 +14,9 @@ import (
 )
 
 const (
-// StripePk         string = "sk_test_4GCs0JDKajd4zhioCN8P0GCv"
-// StripeCustomerId string = "cus_DW5YqCVT1igX9S"
-// StripeCardId     string = "card_1D8ZZUFPvh2XGKyjKo6NiiwQ"
+// StripePk         string = ""
+// StripeCustomerId string = ""
+// StripeCardId     string = ""
 )
 
 func (m *PaymentAction) StripeRefundExecute(chargeId string, amount float32) bool {

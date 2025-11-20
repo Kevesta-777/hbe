@@ -16,7 +16,7 @@ func main() {
 	htmlContent := "<strong>Go Test</strong>"
 
 	message := mail.NewSingleEmail(from, subject, to, plainTextContent, htmlContent)
-	client := sendgrid.NewSendClient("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")
+	client := sendgrid.NewSendClient("")
 	response, err := client.Send(message)
 	if err != nil {
 		log.Println(err)
